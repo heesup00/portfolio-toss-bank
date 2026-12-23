@@ -1404,9 +1404,12 @@ em{font-style:normal}
   var modal=doc.getElementById('fullModal'), fullV=doc.getElementById('cvFull'), fullClose=doc.getElementById('fullClose'), fullBtn=doc.getElementById('cvFullBtn');
   var fullLastFocus=null;
   function seekFull(t){
-    function go(){ try{ fullV.currentTime=t||0; }catch(e){} fullV.play().catch(function(){}); }
+    function go(){ try{ if(t) fullV.currentTime=t; }catch(e){} try{ fullV.play().catch(function(){}); }catch(e){} }
     if(fullV.readyState>=1){ go(); }
-    else { fullV.addEventListener('loadedmetadata', function once(){ fullV.removeEventListener('loadedmetadata', once); go(); }); }
+    else {
+      fullV.addEventListener('loadedmetadata', function once(){ fullV.removeEventListener('loadedmetadata', once); go(); });
+      try{ fullV.load(); }catch(e){}
+    }
   }
   function openFull(t){
     if(!modal.hidden) return;
