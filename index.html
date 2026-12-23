@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김희섭 · Kim Heesup — Visual Designer (Brand) Portfolio</title>
-<meta name="description" content="김희섭 — Visual Designer (Brand). 금융 앱의 글자부터 브랜드 시스템까지, 직접 정의합니다. 타이포그래피부터 아이덴티티, 캠페인, 모션까지 — 오케이체·읏맨체 전용 서체, OK금융그룹 CI·픽토그램 200종, 부산 OK저축은행 읏맨 배구단 캠페인, 핵심가치 ‘다시뛰자’ 아이콘 시스템·모션.">
+<meta name="description" content="김희섭 — Visual Designer (Brand). 금융 앱의 글자부터 브랜드 시스템까지, 직접 정의합니다. 타이포그래피부터 아이덴티티, 모션, 캠페인까지 — 오케이체·읏맨체 전용 서체, OK금융그룹 CI·픽토그램 200종, 핵심가치 ‘다시뛰자’ 아이콘 시스템·모션, 부산 OK저축은행 읏맨 배구단 캠페인.">
 <meta name="theme-color" content="#FFFFFF">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230D0F12'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='16' font-weight='800' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 <style>
@@ -128,14 +128,6 @@ em{font-style:normal}
 .vbtn .ico::before{content:'❚❚'}
 .vbtn.is-paused .ico::before{content:'▶'}
 
-.hero-strip{grid-area:strip;position:relative;display:block;height:clamp(104px,11vw,158px);overflow:hidden;background:#0D0F12}
-.hero-strip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transition:transform 600ms var(--ease)}
-.hero-strip:hover img{transform:scale(1.025)}
-.hero-strip::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,8,10,.82) 0%,rgba(6,8,10,.45) 46%,rgba(6,8,10,.05) 78%)}
-.hero-strip-cap{position:absolute;left:max(var(--pad),calc((100vw - var(--maxw))/2));right:var(--pad);bottom:clamp(12px,1.6vw,22px);z-index:1;display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;color:#F3F5F7;font-size:clamp(13px,1.1vw,15.5px);font-weight:700;letter-spacing:-0.02em;text-shadow:0 1px 12px rgba(0,0,0,.4)}
-.hero-strip-cap .k{font-size:11px;letter-spacing:.12em;color:#C6CCD4;font-variant-numeric:tabular-nums}
-.hero-strip-cap .arr{color:#C6CCD4;transition:transform var(--dur-hover) var(--ease)}
-.hero-strip:hover .hero-strip-cap .arr{transform:translateX(4px);color:#fff}
 
 /* ---------------------------------------------------------- section chrome */
 .case{padding:clamp(84px,8.4vw,148px) 0;position:relative}
@@ -452,119 +444,134 @@ em{font-style:normal}
 .appendix .oneline{margin-top:clamp(20px,2.4vw,32px)}
 .appendix .ol-left .ol-k{font-weight:800;color:var(--ink);margin-right:10px}
 
-/* ============================================================ v4 : Hero readable proof / 01 per-type complete / 02 identity cut / 04 motion compact */
-/* hero — decisive proof under headline */
+/* ============================================================ v5 : 진짜 구조해체 — Hero 증거 3종 / 01 서체 탭 / 02 아이덴티티 2 figs / 03 모션 최소 / 04 배구단 */
+/* Hero — 배구단 스트립 제거, 서체·시스템 증거 3종 (오케이체 앱 UI · 읏맨체 Red Dot · 픽토그램 24종) */
 .hero-title{font-size:clamp(28px,2.9vw,41px);line-height:1.13}
 .hero-proof{margin-top:clamp(14px,1.5vw,20px);display:grid;max-width:520px;border-top:1px solid var(--ink)}
 .hero-proof li{display:flex;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:clamp(13px,.98vw,14.5px);line-height:1.4}
 .hero-proof li b{flex:0 0 auto;font-weight:800;color:var(--ink);letter-spacing:-.02em}
 .hero-proof li span{color:var(--sub);font-weight:600}
+.hero-grid{grid-template-columns:45fr 55fr;grid-template-areas:"copy visual";grid-template-rows:minmax(0,1fr)}
+.hero-row{grid-template-columns:1.05fr 1fr}
+.hero-tile--picto .hero-tile-frame{background:#fff}
+.hero-rd-pill{max-width:calc(100% - 16px);overflow:hidden;text-overflow:ellipsis}
+.hero-rd-pill span{overflow:hidden;text-overflow:ellipsis;min-width:0}
 
-/* 01 서체 — 상단 검증 사실 스트립 + 시각 선행 */
-#case-01{padding-top:clamp(40px,4vw,64px);padding-bottom:clamp(68px,6.6vw,104px)}
-#case-01 .sec-head{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);column-gap:clamp(24px,4vw,64px);align-items:start;max-width:var(--maxw);margin-bottom:clamp(16px,1.8vw,24px)}
-#case-01 .sec-head .sec-kicker{grid-column:1/-1}
-#case-01 .sec-head .display{grid-column:1;grid-row:2/span 2;margin-top:10px}
-#case-01 .sec-head .lead{grid-column:2;grid-row:2;margin-top:0;font-size:clamp(14px,1.1vw,16.5px);max-width:none}
-#case-01 .sec-head .roleline{grid-column:2;grid-row:3;margin-top:10px}
-#case-01 .type-head{margin-bottom:clamp(12px,1.4vw,18px)}
-.type-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:clamp(18px,2vw,28px)}
+/* 01 서체 — 세그먼트 탭 전환 */
+#case-01{padding-top:clamp(40px,4vw,64px);padding-bottom:clamp(56px,5.2vw,84px)}
+#case-01 .sec-head,#case-02 .sec-head,#case-03 .sec-head{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);column-gap:clamp(24px,4vw,64px);align-items:start;max-width:var(--maxw);margin-bottom:clamp(14px,1.6vw,22px)}
+#case-01 .sec-head .sec-kicker,#case-02 .sec-head .sec-kicker,#case-03 .sec-head .sec-kicker{grid-column:1/-1}
+#case-01 .sec-head .display,#case-02 .sec-head .display,#case-03 .sec-head .display{grid-column:1;grid-row:2/span 2;margin-top:10px}
+#case-01 .sec-head .lead,#case-02 .sec-head .lead,#case-03 .sec-head .lead{grid-column:2;grid-row:2;margin-top:0;font-size:clamp(14px,1.1vw,16.5px);max-width:none}
+#case-01 .sec-head .roleline,#case-02 .sec-head .roleline,#case-03 .sec-head .roleline{grid-column:2;grid-row:3;margin-top:10px}
+
+.type-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:clamp(16px,1.8vw,26px)}
 .type-facts div{padding:11px 18px 13px 0;min-width:0}
 .type-facts div+div{padding-left:18px;border-left:1px solid var(--line)}
 .type-facts b{display:block;font-size:clamp(20px,1.95vw,27px);font-weight:800;letter-spacing:-.035em;line-height:1.1;font-variant-numeric:tabular-nums}
 .type-facts span{display:block;margin-top:4px;font-size:13px;color:var(--sub);font-weight:600;line-height:1.4}
 .type-facts em{display:block;margin-top:2px;font-style:normal;font-size:11.5px;color:var(--muted);font-weight:600;line-height:1.4}
-#case-01 .type-block+.type-block{margin-top:clamp(40px,4vw,64px)}
-#case-01 .type-divider{margin-bottom:clamp(26px,2.8vw,44px)}
+
+.type-tabs{display:inline-flex;align-items:center;gap:4px;padding:4px;margin-bottom:clamp(16px,1.8vw,26px);border:1px solid var(--line);border-radius:999px;background:#F1F3F5;max-width:100%}
+.type-tab{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 22px;border-radius:999px;font-size:14.5px;font-weight:700;letter-spacing:-.02em;color:var(--sub);white-space:nowrap;text-align:center;transition:background var(--dur-hover) var(--ease),color var(--dur-hover) var(--ease),box-shadow var(--dur-hover) var(--ease)}
+.type-tab:hover{color:var(--ink)}
+.type-tab .tt-name{font-weight:800}
+.type-tab .tt-sub{font-size:12px;font-weight:600;color:var(--muted)}
+.type-tab[aria-selected="true"]{background:var(--ink);color:#fff;box-shadow:0 8px 18px -10px rgba(25,31,40,.55)}
+.type-tab[aria-selected="true"] .tt-sub{color:rgba(255,255,255,.74)}
+.type-panel{min-width:0;animation:tabIn 220ms var(--ease)}
+@keyframes tabIn{from{opacity:.4;transform:translateY(4px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion: reduce){.type-panel{animation:none}}
+#case-01 .type-head{margin-bottom:clamp(12px,1.4vw,18px)}
+#case-01 .type-tag{display:block;font-size:11.5px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+#case-01 .type-head .h2b{margin-top:8px}
+#case-01 .type-sub{margin-top:4px;font-size:clamp(15px,1.2vw,17px);color:var(--sub);font-weight:600}
+#case-01 .type-year{font-size:12.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+#case-01 .type-badges{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#case-01 .reddot{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px 0 10px;border:1px solid var(--ink);border-radius:999px;font-size:12.5px;font-weight:800;letter-spacing:-.01em;color:var(--ink);white-space:nowrap}
+#case-01 .reddot svg{width:14px;height:14px;flex:0 0 auto}
+#case-01 .reddot small{font-weight:600;color:var(--sub);font-size:11.5px}
+
 .okey-visual{align-items:start}
-.okey-media{grid-column:span 6;display:flex;flex-direction:column;gap:clamp(14px,1.6vw,20px);min-width:0}
+.okey-media{grid-column:span 6;display:flex;flex-direction:column;gap:clamp(12px,1.4vw,18px);min-width:0}
 .okey-text{grid-column:span 6;min-width:0}
 .okey-media .shot-frame{background:#F6F7F9}
 .okey-text .pt:first-child{margin-top:0;padding-top:0;border-top:0}
 .okey-text .pt h4{font-size:clamp(16px,1.35vw,19px)}
 .okey-text .pt p{font-size:13.5px;line-height:1.62}
 .okey-text .tb-stamp{margin-top:12px}
-.eut-notes{margin-top:clamp(32px,3.4vw,56px);padding-top:clamp(22px,2.4vw,34px);border-top:1px solid var(--ink);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,64px);align-items:start}
-.eut-notes .pt{margin:0;padding:0;border:0}
-.eut-notes .tn-h3{margin-top:6px;font-size:clamp(19px,1.7vw,24px);font-weight:800;letter-spacing:-.03em;line-height:1.32}
-.eut-notes .tn-p{margin-top:10px;font-size:13.5px;line-height:1.66;color:var(--sub)}
-.eut-notes .tn-list{margin-top:0;border-top:1px solid var(--line)}
-.eut-notes .tn-list li{display:flex;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.6;color:var(--sub)}
-.eut-notes .tn-list li span{flex:0 0 auto;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;font-size:11px;letter-spacing:.06em;padding-top:3px}
-.eut-notes .tn-list li b{display:block;color:var(--ink);font-weight:800;font-size:13.5px;margin-bottom:1px}
 
-/* 04 모션 — 컴팩트 */
-#case-04{padding-top:clamp(44px,4.2vw,64px);padding-bottom:clamp(36px,3.4vw,52px)}
-#case-04 .sec-head{margin-bottom:clamp(16px,1.6vw,22px)}
-#case-04 .sec-head .display{margin-top:10px}
-#case-04 .sec-head .lead{margin-top:8px}
-#case-04 .sec-head .roleline{margin-top:12px}
-#case-04 .decide{margin-bottom:clamp(14px,1.4vw,20px)}
-#case-04 .decide-cell{padding:clamp(12px,1.2vw,16px) clamp(16px,1.8vw,24px)}
-#case-04 .decide-big{margin-top:5px;font-size:clamp(18px,1.8vw,25px)}
-#case-04 .decide-sub{margin-top:5px;font-size:12.5px}
-#case-04 .decide-list{margin-top:7px}
-#case-04 .decide-list li{padding-top:6px}
-#case-04 .decide-list b{font-size:13px}
-#case-04 .decide-list em{font-size:12px}
-#case-04 .sync{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr)}
-#case-04 .sync-stage{grid-column:1;grid-row:1}
-#case-04 .sync-ctrl .vbtn{align-self:flex-start}
-#case-04 .sync-ctrl{grid-column:2;grid-row:1;border-top:0;border-left:1px solid var(--line);flex-direction:column;align-items:stretch;justify-content:center;gap:10px;padding:14px 16px}
-#case-04 .scrub{flex:0 0 auto;width:100%}
-#case-04 .sync-full{align-self:flex-start}
-#case-04 .sync-frames{grid-column:1/-1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px;padding:10px 16px 12px}
-#case-04 .frames-group+.frames-group{margin-top:0;padding-top:0;border-top:0;border-left:1px solid var(--line);padding-left:18px}
-#case-04 .frames-h{margin-bottom:5px;font-size:11.5px}
-#case-04 .frames{gap:6px}
-#case-04 .fbtn{gap:3px;padding:3px;margin:-3px;width:calc(100% + 6px)}
-#case-04 .fbtn .fmeta{font-size:10px;gap:4px}
-#case-04 .motion-icons{margin-top:clamp(20px,2.2vw,30px)}
-#case-04 .bhead{margin-bottom:10px}
-#case-04 .bhead h3{font-size:clamp(17px,1.5vw,20px)}
-#case-04 .bhead p{font-size:12.5px}
-#case-04 .icons4{gap:clamp(10px,1.2vw,16px)}
-#case-04 .icon-cell{display:flex;align-items:center;gap:12px;min-width:0}
-#case-04 .icon-frame{flex:0 0 100px;width:100px;height:100px;aspect-ratio:1/1}
-#case-04 .icon-cell figcaption{margin-top:0;gap:1px;font-size:12px;line-height:1.42;min-width:0}
-#case-04 .icon-cell figcaption b{font-size:13.5px}
-#case-04 .icon-cell figcaption span{font-size:12px}
-#case-04 .icon-cell figcaption p{margin-top:2px;font-size:11px;line-height:1.38}
-#case-04 .note{margin-top:10px;font-size:12.5px;line-height:1.55}
-#case-04 .result{margin-top:clamp(14px,1.5vw,20px);padding:clamp(12px,1.3vw,16px) clamp(16px,1.7vw,22px)}
-#case-04 .result p{font-size:clamp(14px,1.15vw,16px)}
+.eut-grid{align-items:start}
+.eut-left{grid-column:span 7;min-width:0;display:flex;flex-direction:column;gap:clamp(12px,1.4vw,18px)}
+.eut-right{grid-column:span 5;min-width:0}
+.eut-left .voice-spec{margin-top:0;padding:clamp(16px,1.7vw,24px);gap:clamp(12px,1.4vw,20px);border-radius:14px}
+.eut-left .vs-word{font-size:clamp(34px,3.5vw,56px)}
+.eut-left .vs-meta{padding-top:8px}
+.eut-left .vs-meta b{font-size:13.5px}
+.eut-left .vs-meta span{font-size:11.5px}
+.eut-g4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,14px);align-items:start}
+.eut-g4 .shot-frame{background:#F6F7F9}
+.eut-g4 figcaption{margin-top:7px;font-size:11.5px;line-height:1.4}
+.eut-g4 figcaption b{font-size:12.5px}
+.eut-g4 figcaption span{font-size:11px}
+.eut-res{margin-top:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;line-height:1.5;color:var(--sub)}
+.eut-res b{font-weight:700;color:var(--ink)}
+.eut-res small{font-size:11px;color:var(--muted)}
+.eut-right .pt:first-child{margin-top:0;padding-top:0;border-top:0}
+.eut-right .pt h4{font-size:clamp(15px,1.25vw,18px)}
+.eut-right .pt p{font-size:13px;line-height:1.6}
+.eut-right .tn-list{margin-top:12px;border-top:1px solid var(--line)}
+.eut-right .tn-list li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.55;color:var(--sub)}
+.eut-right .tn-list li span{flex:0 0 auto;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;font-size:10.5px;letter-spacing:.06em;padding-top:2px}
+.eut-right .tn-list li b{display:inline;color:var(--ink);font-weight:800;font-size:12.5px;margin-right:6px}
+.eut-right .tester{margin-top:14px;padding:clamp(14px,1.5vw,20px);border-radius:12px}
+.eut-right .tester-head h4{font-size:clamp(14px,1.2vw,16px)}
+.eut-right .tester-voices button{height:30px;padding:0 12px;font-size:12px}
+.eut-right .tester-field{margin-top:10px}
+.eut-right .tester-field input{height:36px;font-size:13px}
+.eut-right .tester-stage{margin-top:10px;padding:12px 14px;font-size:clamp(20px,2.1vw,30px);border-radius:10px;min-height:1.2em}
+.eut-right .tester-cap{font-size:11px;margin-top:6px}
 
-/* 02 아이덴티티 — 절단·압축 */
-#case-02{padding-top:clamp(52px,4.8vw,80px);padding-bottom:clamp(48px,4.4vw,72px)}
-#case-02 .sec-head{margin-bottom:clamp(24px,2.6vw,38px)}
-.id-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:clamp(24px,2.4vw,36px)}
-.id-facts div{padding:14px 20px 16px 0;min-width:0}
+/* 02 아이덴티티 — figure 딱 2개 (CI 가이드 · 픽토그램 24종), 모티프 4 figs 삭제 */
+#case-02{padding-top:clamp(44px,4.2vw,68px);padding-bottom:clamp(44px,4vw,64px)}
+.id-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:clamp(16px,1.8vw,24px)}
+.id-facts div{padding:12px 20px 14px 0;min-width:0}
 .id-facts div+div{padding-left:20px;border-left:1px solid #DADFE5}
 .id-facts b{display:block;font-size:clamp(22px,2.2vw,30px);font-weight:800;letter-spacing:-.04em;line-height:1.08}
 .id-facts span{display:block;margin-top:4px;font-size:13.5px;color:var(--sub);font-weight:600}
-.ci-top{margin-bottom:0;align-items:start}
-.ci-top .ci-story{grid-column:span 5}
-.ci-top .ci-guide{grid-column:span 7}
-.ci-story .pt h4{font-size:clamp(15px,1.25vw,17px)}
-.ci-story .pt p{font-size:14px;line-height:1.64}
-.picto-row{margin-top:clamp(26px,2.8vw,42px);align-items:start}
-.picto-row .motifs{grid-column:span 4}
-.picto-row .picto24{grid-column:span 8}
-.picto-row .k{margin-bottom:10px}
-.motifs .m2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
-.motifs .shot-frame{background:#fff;border:1px solid var(--line)}
-.motifs figcaption{margin-top:7px;font-size:11.5px;color:var(--sub);line-height:1.42}
-.motifs figcaption b{display:block;font-size:12.5px;font-weight:800;color:var(--ink);margin-bottom:2px}
-.picto24 .shot-frame{background:#fff;border:1px solid var(--line)}
-.picto24 figcaption{margin-top:9px}
-.bhead4{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 12px;margin-bottom:16px;padding-top:16px;border-top:1px solid var(--ink)}
-.bhead4 .fig{font-size:11px;font-weight:800;letter-spacing:.12em;color:var(--muted);font-variant-numeric:tabular-nums}
-.bhead4 h3{font-size:clamp(20px,1.8vw,25px);font-weight:800;letter-spacing:-.03em;line-height:1.3}
-.bhead4 p{width:100%;font-size:13px;color:var(--sub);line-height:1.5}
-.motifs4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(12px,1.6vw,20px)}
-.motifs4 .shot-frame{background:#fff;border:1px solid var(--line)}
-.motifs4 figcaption{margin-top:10px;font-size:12.5px;color:var(--sub);line-height:1.5}
-.motifs4 figcaption b{display:block;font-size:14.5px;font-weight:800;color:var(--ink);margin-bottom:3px}
+.id-rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,28px);padding-top:clamp(14px,1.5vw,20px);border-top:1px solid var(--ink);margin-bottom:clamp(20px,2.2vw,30px)}
+.id-rules .pt{margin:0;padding:0;border:0}
+.id-rules .pt p{margin-top:6px;font-size:13.5px;line-height:1.62;color:var(--sub)}
+.id-figs{align-items:start}
+.id-figs .ci-guide{grid-column:span 6}
+.id-figs .picto24{grid-column:span 6}
+.id-figs .shot-frame{background:#fff;border:1px solid var(--line)}
+.id-figs figcaption{margin-top:9px}
+
+/* 03 모션 — 장치 1개(전체 71초본 모달) · figure 1개(16.8초 루프) */
+#case-03{padding-top:clamp(44px,4.4vw,68px);padding-bottom:clamp(40px,3.8vw,60px)}
+#case-03 .decide{margin-bottom:clamp(14px,1.5vw,20px);grid-template-columns:4fr 44px 8fr}
+#case-03 .decide-cell{padding:clamp(12px,1.2vw,16px) clamp(16px,1.8vw,24px)}
+#case-03 .decide-big{margin-top:4px;font-size:clamp(18px,1.75vw,24px)}
+#case-03 .decide-sub{margin-top:4px;font-size:12.5px}
+#case-03 .decide-list{margin-top:8px}
+#case-03 .decide-list li{padding-top:6px}
+#case-03 .decide-list b{font-size:13px}
+#case-03 .decide-list em{font-size:11.5px}
+.mv-grid{align-items:start}
+.mv-vid{grid-column:span 8;min-width:0}
+.mv-frame{display:block;position:relative;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.mv-frame video{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#000}
+.mv-vid figcaption{margin-top:10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:13px;line-height:1.45}
+.mv-vid figcaption b{font-weight:700;color:var(--ink)}
+.mv-vid figcaption span{color:var(--muted);font-size:12.5px}
+.mv-side{grid-column:span 4;min-width:0;display:flex;flex-direction:column;gap:12px}
+.mv-side .result{margin-top:0;grid-template-columns:1fr;gap:8px;padding:clamp(16px,1.6vw,22px);border-radius:12px}
+.mv-side .result .k{white-space:normal}
+.mv-side .result p{font-size:clamp(14px,1.1vw,15.5px)}
+.mv-note{font-size:12px;line-height:1.6;color:var(--sub)}
+.mv-full{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--ink);white-space:nowrap;transition:background var(--dur-hover) var(--ease)}
+.mv-full:hover{background:rgba(255,255,255,.08)}
 
 /* 부록 — CHUCA 컴팩트 라이트 카드 */
 .chuca-compact{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:clamp(16px,2vw,28px);align-items:center;padding:clamp(12px,1.15vw,16px) clamp(18px,1.7vw,24px);background:#fff;border:1px solid var(--line);border-radius:14px;min-height:0}
@@ -594,8 +601,6 @@ em{font-style:normal}
   .grid12>*{grid-column:auto!important}
   .sticky{position:static}
   .split66 .tb-text,.split66 .tb-media,.split75 .app-text,.split75 .app-media{grid-column:auto}
-  .ci-top .ci-story,.ci-top .ci-guide,.picto-row .motifs,.picto-row .picto24{grid-column:auto}
-  .eut-gallery .g3,.eut-gallery .g6{grid-column:auto}
   .bento .b-left,.bento .b-side,.bento .b-row{grid-column:auto}
   .bento .b-row{grid-template-columns:1fr}
   .bento .b-row .r1,.bento .b-row .r2,.bento .b-row .r3{grid-column:auto}
@@ -608,33 +613,40 @@ em{font-style:normal}
   .chuca-card{grid-template-columns:1fr}
   .ch-media{justify-content:center}
   .ct-grid{grid-template-columns:1fr}
-  .frames{grid-template-columns:repeat(3,minmax(0,1fr))}
   .voice-spec{grid-template-columns:1fr}
   .vs-word{font-size:clamp(52px,14vw,96px)}
-  .posters4{grid-template-columns:repeat(2,minmax(0,1fr))}
   .decide{grid-template-columns:1fr}
   .decide-arrow{border-left:0;border-right:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:8px}
   .decide-arrow span{transform:rotate(90deg)}
   .decide-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-grid{grid-template-columns:1fr;grid-template-areas:"copy" "visual";grid-template-rows:auto auto;min-height:0}
+  .hero-copy{padding:28px 24px 16px 24px}
+  .hero-visual{padding:4px 24px 22px 24px}
+  #case-01 .sec-head,#case-02 .sec-head,#case-03 .sec-head{display:block}
+  .okey-media,.okey-text,.eut-left,.eut-right,.mv-vid,.mv-side{grid-column:auto}
+  .id-rules{grid-template-columns:1fr;gap:14px}
+  .eut-g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  .id-figs .ci-guide,.id-figs .picto24{grid-column:auto}
+  .chuca-compact{grid-template-columns:minmax(0,1fr) 96px;padding:14px}
+  .chuca-compact .cc-frame{width:96px;height:112px}
 }
 @media (max-width:760px){
   body{font-size:15px}
-  /* hero: stack — light copy on top, dark video below (50:50), then specimen, then strip */
-  .hero-grid{grid-template-columns:1fr;grid-template-areas:"copy" "visual" "strip";grid-template-rows:auto auto auto;min-height:0}
   .hero-copy{padding:24px 20px 18px 20px}
   .hero-visual{padding:6px 20px 22px 20px}
-  .hero-strip{height:150px}
   .type-cuts{grid-template-columns:1fr}
-  .hero-strip img{object-position:62% 42%}
-  .hero-strip::after{background:linear-gradient(0deg,rgba(6,8,10,.86) 0%,rgba(6,8,10,.35) 60%,rgba(6,8,10,.05) 100%)}
-  .hero-strip-cap{left:20px;right:20px;bottom:12px;font-size:13px}
   .sec-meta{margin-left:0;width:100%}
   .type-year{white-space:normal}
-  .icons4{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
-  .grid66{grid-template-columns:1fr}
-  .sync-ctrl{padding:12px 14px}
-  .sync-frames{padding:14px}
-  .frames{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .type-tabs{display:flex;width:100%;border-radius:14px}
+  .type-tab{flex:1;justify-content:center;padding:0 10px;height:42px;font-size:13.5px;gap:6px}
+  .type-tab .tt-sub{font-size:11px}
+  .type-facts,.id-facts{grid-template-columns:1fr}
+  .type-facts div+div,.id-facts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
+  .type-facts div,.id-facts div{padding:12px 0 13px}
+  .hero-proof li{font-size:13px}
+  .hero-row{grid-template-columns:1.05fr 1fr;gap:8px}
+  .hero-rd-pill{display:none}
+  .hero-visual-cap{font-size:12px}
   .oneline{padding:20px 0}
   .tester-stage{font-size:clamp(22px,7.2vw,34px)}
   .lb-stage{padding:0 8px}
@@ -646,32 +658,6 @@ em{font-style:normal}
 @media (max-width:420px){
   .hero-cta{max-width:none}
   .statline b{font-size:24px}
-}
-@media (max-width:900px){
-  .hero-grid{grid-template-columns:1fr;grid-template-areas:"copy" "visual" "strip";grid-template-rows:auto auto auto;min-height:0}
-  .hero-copy{padding:28px 24px 16px 24px}
-  .hero-visual{padding:4px 24px 22px 24px}
-  #case-01 .sec-head{display:block}
-  .okey-media,.okey-text{grid-column:auto}
-  .eut-notes{grid-template-columns:1fr;gap:22px}
-  .motifs4{grid-template-columns:repeat(2,minmax(0,1fr))}
-  #case-04 .sync{display:block}
-  #case-04 .sync-ctrl{border-left:0;border-top:1px solid var(--line);flex-direction:row;flex-wrap:wrap;align-items:center}
-  #case-04 .scrub{flex:1 1 140px;width:auto}
-  #case-04 .sync-frames{grid-template-columns:1fr;row-gap:10px}
-  #case-04 .frames-group+.frames-group{border-left:0;border-top:1px solid var(--line);padding-left:0;padding-top:10px}
-  .chuca-compact{grid-template-columns:minmax(0,1fr) 96px;padding:14px}
-  .chuca-compact .cc-frame{width:96px;height:112px}
-}
-@media (max-width:760px){
-  .type-facts,.id-facts{grid-template-columns:1fr}
-  .type-facts div+div,.id-facts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
-  .type-facts div,.id-facts div{padding:12px 0 13px}
-  .hero-proof li{font-size:13px}
-  .hero-row{grid-template-columns:1.25fr 1fr;gap:8px}
-  .hero-rd-pill{font-size:10px;padding:4px 7px;top:6px;right:6px}
-  #case-04 .icon-frame{flex-basis:80px;width:80px;height:80px}
-  #case-04 .icon-cell{gap:9px}
 }
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
@@ -688,8 +674,8 @@ em{font-style:normal}
     <nav class="nav-links" aria-label="주요 섹션">
       <a href="#case-01" data-spy><i>01</i>서체</a>
       <a href="#case-02" data-spy><i>02</i>아이덴티티</a>
-      <a href="#case-03" data-spy><i>03</i>배구단</a>
-      <a href="#case-04" data-spy><i>04</i>모션</a>
+      <a href="#case-03" data-spy><i>03</i>모션</a>
+      <a href="#case-04" data-spy><i>04</i>배구단</a>
       <a href="#appendix" data-spy>부록</a>
       <a href="#contact" data-spy>연락처</a>
     </nav>
@@ -702,8 +688,8 @@ em{font-style:normal}
 <div class="drawer" id="drawer">
   <a href="#case-01">01 서체 <span>오케이체 · 읏맨체</span></a>
   <a href="#case-02">02 아이덴티티 <span>BI·CI 가이드 · 픽토그램 200종</span></a>
-  <a href="#case-03">03 배구단 <span>배구단 캠페인 · 팝업스토어</span></a>
-  <a href="#case-04">04 모션 <span>Icon System · Motion</span></a>
+  <a href="#case-03">03 모션 <span>핵심가치 ‘다시뛰자’ · Icon System</span></a>
+  <a href="#case-04">04 배구단 <span>배구단 캠페인 · 팝업스토어</span></a>
   <a href="#appendix">부록 <span>CHUCA · 동양증권 BI</span></a>
   <a href="#contact">연락처 <span>Contact</span></a>
   <a href="assets/docs/summary-kimheesup-portfolio-tossbank.pdf" target="_blank" rel="noopener">요약 PDF <span>↗</span></a>
@@ -716,7 +702,7 @@ em{font-style:normal}
   <div class="hero-grid">
     <div class="hero-copy">
       <div class="hero-meta">
-        <span class="hero-label">Typography · Identity · Campaign · Motion</span>
+        <span class="hero-label">Typography · Identity · Motion · Campaign</span>
         <span class="hero-role">지원 직무 — 토스뱅크 <b>Visual Designer (Brand)</b></span>
       </div>
       <h1 class="hero-title">금융 앱의 글자부터<br>브랜드 시스템까지,<br><em>직접 정의합니다.</em></h1>
@@ -725,7 +711,7 @@ em{font-style:normal}
         <li><b>읏맨체</b><span>Red Dot Award 2022 본상</span></li>
         <li><b>픽토그램 200종</b><span>그룹 BI·CI 가이드</span></li>
       </ul>
-      <p class="hero-sub">타이포그래피부터 브랜드 시스템과 캠페인, 모션까지 — 문제를 정의하는 순간부터 최종 형태까지.</p>
+      <p class="hero-sub">타이포그래피부터 브랜드 시스템과 모션, 캠페인까지 — 문제를 정의하는 순간부터 최종 형태까지.</p>
       <div class="hero-cta">
         <a class="btn btn--dark" href="assets/docs/summary-kimheesup-portfolio-tossbank.pdf" target="_blank" rel="noopener">요약 PDF <span aria-hidden="true">↗</span></a>
         <a class="btn" href="#contact">연락처 <span aria-hidden="true">→</span></a>
@@ -734,31 +720,26 @@ em{font-style:normal}
 
     <div class="hero-visual" id="heroVisual">
       <div class="hero-plate">
-        <a class="hero-step hero-step--app" href="#case-01" aria-label="01 오케이체 — 금융 앱 UI 적용 화면, 서체 케이스 보기">
+        <a class="hero-step hero-step--app" href="#case-01" data-tab-target="okey" aria-label="01 오케이체 — 금융 앱 UI 적용 화면, 서체 케이스 보기">
           <span class="hero-app-frame"><img src="assets/img/c03-okey-app-wide.webp" width="516" height="228" loading="eager" decoding="async" alt="오케이체가 적용된 금융 앱 UI 화면 — 상품몰과 계좌 화면, 2024"><span class="hero-zoom" aria-hidden="true"></span></span>
           <span class="hero-visual-cap"><span class="k">01 · 오케이체</span> 금융 앱 UI 적용 — 2024 · 숫자·금액·버튼 라벨 <span class="hero-arrow" aria-hidden="true">→</span></span>
         </a>
         <div class="hero-row">
-          <a class="hero-tile hero-tile--reddot" href="#case-01" aria-label="01 읏맨체 — Red Dot Award 2022 본상, 서체 케이스 보기">
-            <span class="hero-tile-frame"><img src="assets/img/c02-eutmarn-reddot.webp" width="715" height="462" loading="eager" decoding="async" alt="2022 Red Dot Award — 읏맨체 본상 수상 이미지"><span class="hero-rd-pill">읏맨체 · Red Dot Award 2022 본상</span><span class="hero-zoom" aria-hidden="true"></span></span>
+          <a class="hero-tile hero-tile--reddot" href="#case-01" data-tab-target="eutmarn" aria-label="01 읏맨체 — Red Dot Award 2022 본상, 서체 케이스 보기">
+            <span class="hero-tile-frame"><img src="assets/img/c02-eutmarn-reddot.webp" width="715" height="462" loading="eager" decoding="async" alt="2022 Red Dot Award — 읏맨체 본상 수상 이미지"><span class="hero-rd-pill"><span>읏맨체 · Red Dot Award 2022 본상</span></span><span class="hero-zoom" aria-hidden="true"></span></span>
             <span class="hero-visual-cap"><span class="k">01 · 읏맨체</span> Red Dot Award 2022 본상 <span class="hero-arrow" aria-hidden="true">→</span></span>
           </a>
-          <a class="hero-tile hero-tile--spec" href="#case-01" aria-label="01 오케이체 — 스페시멘, 서체 케이스 보기">
-            <span class="hero-tile-frame"><img src="assets/img/c03-okey-specimen.webp" width="747" height="400" loading="eager" decoding="async" alt="오케이체 스페시멘 — 더 쓰기 쉽고 더 읽기 쉬운 오케이체"><span class="hero-zoom" aria-hidden="true"></span></span>
-            <span class="hero-visual-cap"><span class="k">01 · 오케이체</span> 스페시멘 <span class="hero-arrow" aria-hidden="true">→</span></span>
+          <a class="hero-tile hero-tile--picto" href="#case-02" aria-label="02 아이덴티티 — 픽토그램 200종, 아이덴티티 케이스 보기">
+            <span class="hero-tile-frame"><img src="assets/img/c04-picto-24.webp" width="1250" height="846" loading="eager" decoding="async" alt="OK금융그룹 픽토그램 200종 중 대표 24종 그리드"><span class="hero-zoom" aria-hidden="true"></span></span>
+            <span class="hero-visual-cap"><span class="k">02 · 아이덴티티</span> 픽토그램 200종 · 그룹 BI·CI <span class="hero-arrow" aria-hidden="true">→</span></span>
           </a>
         </div>
       </div>
     </div>
-
-    <a class="hero-strip" href="#case-03" aria-label="03 부산 OK저축은행 읏맨 배구단 캠페인 보기">
-      <img src="assets/img/hero-strip.webp" width="1000" height="132" loading="eager" decoding="async" alt="부산 OK저축은행 읏맨 배구단 홈 경기장 풀샷 — 관중과 선수단">
-      <span class="hero-strip-cap"><span class="k">03</span> 부산 OK저축은행 읏맨 배구단 — 연고지 이전 캠페인, 출정식부터 홈개막전까지 <span class="arr" aria-hidden="true">→</span></span>
-    </a>
   </div>
 </section>
 
-<!-- ============================================================ 01 서체 — 오케이체 · 읏맨체 -->
+<!-- ============================================================ 01 서체 — 오케이체 · 읏맨체 (세그먼트 탭) -->
 <section class="case case--light" id="case-01" data-gallery="g01" aria-labelledby="t01">
   <div class="wrap">
     <header class="sec-head">
@@ -774,8 +755,13 @@ em{font-style:normal}
       <div><b>3종 패밀리</b><span>읏찬체 · 읏궁체 · 읏뚱체</span><em>기획·디렉션 김희섭 / 글자 제작 엉뚱상상</em></div>
     </div>
 
-    <!-- A. 오케이체 — 시각(스페시멘 · 금융 앱 UI) 먼저 -->
-    <article class="type-block" id="okey">
+    <div class="type-tabs rv" role="tablist" aria-label="서체 사례 선택">
+      <button class="type-tab" id="tab-okey" type="button" role="tab" aria-selected="true" aria-controls="panel-okey" tabindex="0"><span class="tt-name">오케이체</span><span class="tt-sub">2024 금융 앱</span></button>
+      <button class="type-tab" id="tab-eutmarn" type="button" role="tab" aria-selected="false" aria-controls="panel-eutmarn" tabindex="-1"><span class="tt-name">읏맨체</span><span class="tt-sub">Red Dot 2022</span></button>
+    </div>
+
+    <!-- A. 오케이체 -->
+    <article class="type-panel" id="panel-okey" role="tabpanel" aria-labelledby="tab-okey" tabindex="0">
       <header class="type-head">
         <div>
           <span class="type-tag">최근 작업 — 금융 앱</span>
@@ -824,105 +810,103 @@ em{font-style:normal}
           </div>
         </div>
       </div>
-
-      <!-- 서체 수정 전후 컷(2~3장)이 준비되면 이 .type-cuts 그리드 안에 figure.shot을 넣으면 별도 개편 없이 바로 표시됩니다 (비어 있으면 렌더링되지 않음) -->
       <div class="type-cuts"></div>
     </article>
 
-    <!-- B. 읏맨체 — 바로 이어 시각 먼저 : 세 목소리 · Red Dot 2022 · 보이스 테스터 -->
-    <article class="type-block" id="eutmarn">
-      <div class="type-divider" role="presentation"></div>
+    <!-- B. 읏맨체 -->
+    <article class="type-panel" id="panel-eutmarn" role="tabpanel" aria-labelledby="tab-eutmarn" tabindex="0" hidden>
       <header class="type-head">
         <div>
           <span class="type-tag">캐릭터 서체 — 읏맨의 세 가지 목소리</span>
           <h3 class="h2b">읏맨체</h3>
-          <p class="type-sub">하나의 캐릭터, 세 가지 목소리</p>
+          <p class="type-sub">하나의 캐릭터, 세 가지 목소리 · 2021.06 ~ 2022.05 · 2022.05.15 무료 배포</p>
         </div>
         <div class="type-badges">
           <span class="reddot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.4" fill="currentColor"/></svg>Red Dot Award 2022 본상 <small>— 읏맨체</small></span>
         </div>
       </header>
-      <p class="type-year">2021.06 ~ 2022.05 · 2022.05.15 무료 배포 · 읏찬체 · 읏궁체 · 읏뚱체</p>
 
-      <div class="voice-spec rv" aria-label="읏맨체 패밀리 스페시멘">
-        <div class="vs-col">
-          <div class="vs-word vs-chan">힘차게</div>
-          <div class="vs-meta"><b>읏찬체</b><span>강한 목소리 — 힘찬 순간</span></div>
-        </div>
-        <div class="vs-col">
-          <div class="vs-word vs-gung">진지하게</div>
-          <div class="vs-meta"><b>읏궁체</b><span>부드러운 목소리 — 진지한 순간</span></div>
-        </div>
-        <div class="vs-col">
-          <div class="vs-word vs-ddung">귀엽게</div>
-          <div class="vs-meta"><b>읏뚱체</b><span>귀여운 목소리 — 귀여운 순간</span></div>
-        </div>
-      </div>
-
-      <div class="grid12 eut-gallery">
-        <figure class="shot g3">
-          <button class="shot-btn" type="button" aria-label="읏맨체 패밀리 — 읏찬체 확대 보기" data-cap="읏찬체 — 강한 목소리 · 힘찬 순간">
-            <span class="shot-frame shot-frame--contain" style="--ar:243/152"><img src="assets/img/c02-eutmarn-a.webp" width="243" height="152" loading="lazy" decoding="async" alt="읏맨체 패밀리 — 읏찬체"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>읏찬체</b><span>강한 목소리</span></figcaption>
-        </figure>
-        <figure class="shot g3">
-          <button class="shot-btn" type="button" aria-label="읏맨체 패밀리 — 읏궁체 확대 보기" data-cap="읏궁체 — 부드러운 목소리 · 진지한 순간">
-            <span class="shot-frame shot-frame--contain" style="--ar:243/152"><img src="assets/img/c02-eutmarn-b.webp" width="243" height="152" loading="lazy" decoding="async" alt="읏맨체 패밀리 — 읏궁체"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>읏궁체</b><span>부드러운 목소리</span></figcaption>
-        </figure>
-        <figure class="shot g3">
-          <button class="shot-btn" type="button" aria-label="읏맨체 패밀리 — 읏뚱체 확대 보기" data-cap="읏뚱체 — 귀여운 목소리 · 귀여운 순간">
-            <span class="shot-frame shot-frame--contain" style="--ar:243/152"><img src="assets/img/c02-eutmarn-c.webp" width="243" height="152" loading="lazy" decoding="async" alt="읏맨체 패밀리 — 읏뚱체"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>읏뚱체</b><span>귀여운 목소리</span></figcaption>
-        </figure>
-        <figure class="shot g3">
-          <button class="shot-btn" type="button" aria-label="2022 Red Dot Award 읏맨체 수상 확대 보기" data-cap="2022 Red Dot Award — 읏맨체 본상 · Red Dot 공식 · Design: DDUNGSANG Corp. + OK금융그룹">
-            <span class="shot-frame shot-frame--contain" style="--ar:715/462"><img src="assets/img/c02-eutmarn-reddot.webp" width="715" height="462" loading="lazy" decoding="async" alt="2022 Red Dot Award — 읏맨체 본상"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>2022 Red Dot Award — 읏맨체 본상</b><span>Red Dot 공식</span></figcaption>
-        </figure>
-      </div>
-      <p class="eut-res"><span><b>2022 Red Dot Award 본상</b> — 전용 서체 ‘읏맨체’</span><span><b>2022.05.15</b> 무료 배포</span><span><b>한글 2,350자 · 라틴 94자 · KS 심볼 986자 · 딩벳 15자</b> <small>(타이포그래피 서울 2022.08.18)</small></span></p>
-
-      <div class="tester rv" id="tester">
-        <div class="tester-head">
-          <div>
-            <span class="k">Voice Tester</span>
-            <h4>세 목소리로 같은 문장을 비교해 보세요.</h4>
+      <div class="grid12 eut-grid rv">
+        <div class="eut-left">
+          <div class="voice-spec" aria-label="읏맨체 패밀리 예시">
+            <div class="vs-col">
+              <div class="vs-word vs-chan">힘차게</div>
+              <div class="vs-meta"><b>읏찬체</b><span>강한 목소리 — 힘찬 순간</span></div>
+            </div>
+            <div class="vs-col">
+              <div class="vs-word vs-gung">진지하게</div>
+              <div class="vs-meta"><b>읏궁체</b><span>부드러운 목소리 — 진지한 순간</span></div>
+            </div>
+            <div class="vs-col">
+              <div class="vs-word vs-ddung">귀엽게</div>
+              <div class="vs-meta"><b>읏뚱체</b><span>귀여운 목소리 — 귀여운 순간</span></div>
+            </div>
           </div>
-          <div class="tester-voices" role="group" aria-label="읏맨체 목소리 선택">
-            <button type="button" data-voice="chan" aria-pressed="true">읏찬체</button>
-            <button type="button" data-voice="gung" aria-pressed="false">읏궁체</button>
-            <button type="button" data-voice="ddung" aria-pressed="false">읏뚱체</button>
+
+          <div class="eut-g4">
+            <figure class="shot">
+              <button class="shot-btn" type="button" aria-label="읏맨체 패밀리 — 읏찬체 확대 보기" data-cap="읏찬체 — 강한 목소리 · 힘찬 순간">
+                <span class="shot-frame shot-frame--contain" style="--ar:243/152"><img src="assets/img/c02-eutmarn-a.webp" width="243" height="152" loading="eager" decoding="async" alt="읏맨체 패밀리 — 읏찬체"><span class="zoom-badge" aria-hidden="true"></span></span>
+              </button>
+              <figcaption><b>읏찬체</b><span>강한 목소리</span></figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="shot-btn" type="button" aria-label="읏맨체 패밀리 — 읏궁체 확대 보기" data-cap="읏궁체 — 부드러운 목소리 · 진지한 순간">
+                <span class="shot-frame shot-frame--contain" style="--ar:243/152"><img src="assets/img/c02-eutmarn-b.webp" width="243" height="152" loading="eager" decoding="async" alt="읏맨체 패밀리 — 읏궁체"><span class="zoom-badge" aria-hidden="true"></span></span>
+              </button>
+              <figcaption><b>읏궁체</b><span>부드러운 목소리</span></figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="shot-btn" type="button" aria-label="읏맨체 패밀리 — 읏뚱체 확대 보기" data-cap="읏뚱체 — 귀여운 목소리 · 귀여운 순간">
+                <span class="shot-frame shot-frame--contain" style="--ar:243/152"><img src="assets/img/c02-eutmarn-c.webp" width="243" height="152" loading="eager" decoding="async" alt="읏맨체 패밀리 — 읏뚱체"><span class="zoom-badge" aria-hidden="true"></span></span>
+              </button>
+              <figcaption><b>읏뚱체</b><span>귀여운 목소리</span></figcaption>
+            </figure>
+            <figure class="shot">
+              <button class="shot-btn" type="button" aria-label="2022 Red Dot Award 읏맨체 수상 확대 보기" data-cap="2022 Red Dot Award — 읏맨체 본상 · Red Dot 공식 · Design: DDUNGSANG Corp. + OK금융그룹">
+                <span class="shot-frame shot-frame--contain" style="--ar:715/462"><img src="assets/img/c02-eutmarn-reddot.webp" width="715" height="462" loading="eager" decoding="async" alt="2022 Red Dot Award — 읏맨체 본상"><span class="zoom-badge" aria-hidden="true"></span></span>
+              </button>
+              <figcaption><b>Red Dot 2022</b><span>읏맨체 본상</span></figcaption>
+            </figure>
+          </div>
+          <p class="eut-res"><span><b>2022 Red Dot Award 본상</b> — 전용 서체 ‘읏맨체’</span><span><b>2022.05.15</b> 무료 배포</span><span><b>한글 2,350자 · 라틴 94자 · KS 심볼 986자 · 딩벳 15자</b> <small>(타이포그래피 서울 2022.08.18)</small></span></p>
+        </div>
+
+        <div class="eut-right">
+          <div class="pt">
+            <span class="k">문제 정의 · 사고 흐름</span>
+            <h4>캐릭터의 말투를 굵기 위계로는 담을 수 없다.</h4>
+            <p>읏맨은 표정과 말투가 캐릭터의 정체성이다. 서체를 굵기로만 나누면 말투는 남지 않는다. 같은 문장을 ‘힘차게’, ‘진지하게’, ‘귀엽게’ 말하는 세 가지 목소리로 나누고, 자소에 캐릭터의 표정을 반영했다.</p>
+          </div>
+          <ol class="tn-list">
+            <li><span>01</span><div><b>목소리를 기준으로 나눈다</b>굵기 대신 감정의 종류로 세 패밀리를 만들었다. 읏찬체는 힘찬 순간, 읏궁체는 진지한 순간, 읏뚱체는 귀여운 순간의 목소리를 맡는다.</div></li>
+            <li><span>02</span><div><b>자형에 캐릭터를 반영한다</b>‘ㅇ’ 꼴에 당근 머리 모티프를 넣은 읏뚱체, ‘ㅅ·ㅈ·ㅊ’의 세로 모임을 받침 유무에 따라 다르게 그린 읏찬체, 궁서체의 붓결을 일부 차용한 읏궁체.</div></li>
+            <li><span>03</span><div><b>세 목소리를 한 세트로 낸다</b>한글 2,350자 · 라틴 94자 · KS 심볼 986자 · 딩벳 15자. 2022.05.15 무료 배포, 2022 Red Dot Award 본상.</div></li>
+          </ol>
+
+          <div class="tester" id="tester">
+            <div class="tester-head">
+              <div>
+                <span class="k">Voice Tester</span>
+                <h4>세 목소리로 같은 문장을 비교해 보세요.</h4>
+              </div>
+              <div class="tester-voices" role="group" aria-label="읏맨체 목소리 선택">
+                <button type="button" data-voice="chan" aria-pressed="true">읏찬체</button>
+                <button type="button" data-voice="gung" aria-pressed="false">읏궁체</button>
+                <button type="button" data-voice="ddung" aria-pressed="false">읏뚱체</button>
+              </div>
+            </div>
+            <div class="tester-field">
+              <label for="testerText">문장</label>
+              <input id="testerText" type="text" value="은행을 정의하는 은행" maxlength="28" autocomplete="off" spellcheck="false">
+            </div>
+            <output class="tester-stage" id="testerStage" data-voice="chan" aria-live="polite">은행을 정의하는 은행</output>
+            <p class="tester-cap">기본 문구 · 글자는 읏맨체 3종 원본(웹폰트)으로 조판합니다.</p>
           </div>
         </div>
-        <div class="tester-field">
-          <label for="testerText">문장</label>
-          <input id="testerText" type="text" value="은행을 정의하는 은행" maxlength="28" autocomplete="off" spellcheck="false">
-        </div>
-        <output class="tester-stage" id="testerStage" data-voice="chan" aria-live="polite">은행을 정의하는 은행</output>
-        <p class="tester-cap">기본 문구 · 글자는 읏맨체 3종 원본(웹폰트)으로 조판합니다.</p>
       </div>
-
-      <div class="eut-notes rv">
-        <div class="pt">
-          <span class="k">문제 정의 · 사고 흐름</span>
-          <h3 class="tn-h3">캐릭터의 말투를<br>굵기 위계로는 담을 수 없다.</h3>
-          <p class="tn-p">읏맨은 표정과 말투가 캐릭터의 정체성이다. 서체를 굵기로만 나누면 말투는 남지 않는다. 같은 문장을 ‘힘차게’, ‘진지하게’, ‘귀엽게’ 말하는 세 가지 목소리로 나누고, 자소에 캐릭터의 표정을 반영했다.</p>
-        </div>
-        <ol class="tn-list">
-          <li><span>01</span><div><b>목소리를 기준으로 나눈다</b>굵기로 나누는 대신 감정의 종류를 기준으로 세 패밀리를 만들었다. 읏찬체는 힘찬 순간, 읏궁체는 진지한 순간, 읏뚱체는 귀여운 순간의 목소리를 맡는다.</div></li>
-          <li><span>02</span><div><b>자형에 캐릭터를 반영한다</b>‘ㅇ’ 꼴에 당근 머리 모티프를 넣은 읏뚱체, ‘ㅅ·ㅈ·ㅊ’의 세로 모임을 받침 유무에 따라 다르게 그린 읏찬체, 궁서체의 붓결을 일부 차용해 리듬을 준 읏궁체 — 세 패밀리 모두 읏맨의 표정을 자형 규칙으로 옮겼다.</div></li>
-          <li><span>03</span><div><b>세 목소리를 한 세트로 낸다</b>한글 2,350자 · 라틴 94자 · KS 심볼 986자 · 딩벳 15자로 구성했다. 2022.05.15 무료로 배포했고, 2022 Red Dot Award 본상을 받았다.</div></li>
-        </ol>
-      </div>
-
       <div class="type-cuts"></div>
     </article>
-
   </div>
 </section>
 
@@ -943,63 +927,29 @@ em{font-style:normal}
       <div><b>전 접점</b><span>디지털 · 오프라인 · 사인 일관 적용</span></div>
     </div>
 
-    <!-- 01 거버넌스 요약 + CI 가이드 대표 1장 -->
-    <div class="grid12 ci-top rv">
-      <div class="col5 ci-story">
-        <div class="pt">
-          <span class="k">문제</span>
-          <p>계열사와 제작사가 쓰는 컬러·그래픽·서식·사이니지가 각기 달라지면 고객이 보는 브랜드는 하나가 아니다. 그룹의 그래픽 포인트에 맞는 아이콘 체계도 필요했다.</p>
-        </div>
-        <div class="pt">
-          <span class="k">거버넌스</span>
-          <p>2015.06부터 그룹 CI 리뉴얼, 컬러 가이드, 사이니지 가이드, 서식류 매뉴얼을 만들고 전 계열사 제작물을 검수했다. 기준이 문서로 남아야 계열사와 제작사가 같은 언어로 움직인다.</p>
-        </div>
-        <div class="pt">
-          <span class="k">통일 규칙</span>
-          <p>‘콜럼버스의 달걀’ 셰이프를 모티프로 삼아 둥근 형태 A·B·C, 커브 라인, 사람을 닮은 형태의 규칙을 정했다. 이 규칙이 픽토그램 200종의 공통 언어가 됐다.</p>
-        </div>
+    <div class="id-rules rv">
+      <div class="pt">
+        <span class="k">문제</span>
+        <p>계열사와 제작사가 쓰는 컬러·그래픽·서식·사이니지가 각기 달라지면 고객이 보는 브랜드는 하나가 아니다. 그룹의 그래픽 포인트에 맞는 아이콘 체계도 필요했다.</p>
       </div>
-      <figure class="col7 ci-guide shot">
+      <div class="pt">
+        <span class="k">거버넌스</span>
+        <p>2015.06부터 그룹 CI 리뉴얼, 컬러 가이드, 사이니지 가이드, 서식류 매뉴얼을 만들고 전 계열사 제작물을 검수했다. 기준이 문서로 남아야 계열사와 제작사가 같은 언어로 움직인다.</p>
+      </div>
+      <div class="pt">
+        <span class="k">통일 규칙</span>
+        <p>‘콜럼버스의 달걀’ 모티프 4원칙(둥근 형태 A·B·C, 커브 라인, 사람 형태)을 세우고, 그 규칙을 픽토그램 200종의 공통 언어로 옮겼다.</p>
+      </div>
+    </div>
+
+    <div class="grid12 id-figs rv">
+      <figure class="col6 ci-guide shot">
         <button class="shot-btn" type="button" aria-label="OK금융그룹 CI 리뉴얼 및 가이드·서식류 매뉴얼 확대 보기" data-cap="CI 리뉴얼 및 가이드 · 서식류 매뉴얼 — 2015.06 ~ · 구축 총괄">
           <span class="shot-frame" style="--ar:670/368"><img src="assets/img/c01-ci-guide.webp" width="670" height="368" loading="lazy" decoding="async" alt="OK금융그룹 CI 리뉴얼 및 가이드·서식류 매뉴얼"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
         <figcaption><b>CI 리뉴얼 및 가이드 · 서식류 매뉴얼</b><span>2015.06 ~ · 구축 총괄</span></figcaption>
       </figure>
-    </div>
-
-    <!-- 02 모티프 4종 + 픽토그램 24종 -->
-    <div class="grid12 picto-row rv">
-      <div class="col4 motifs">
-        <span class="k">모티프 — ‘콜럼버스의 달걀’에서 출발한 네 가지 규칙</span>
-        <div class="m2">
-          <figure class="shot">
-            <button class="shot-btn" type="button" aria-label="모티프 — 달걀 셰이프 확대 보기" data-cap="모티프 — 달걀 셰이프">
-              <span class="shot-frame shot-frame--contain" style="--ar:202/152"><img src="assets/img/c01-picto-egg.webp" width="202" height="152" loading="lazy" decoding="async" alt="모티프 — 달걀 셰이프"><span class="zoom-badge" aria-hidden="true"></span></span>
-            </button>
-            <figcaption><b>달걀 셰이프</b>기본 모티프</figcaption>
-          </figure>
-          <figure class="shot">
-            <button class="shot-btn" type="button" aria-label="둥근 형태 A·B·C 확대 보기" data-cap="둥근 형태 A·B·C">
-              <span class="shot-frame shot-frame--contain" style="--ar:202/152"><img src="assets/img/c01-picto-round.webp" width="202" height="152" loading="lazy" decoding="async" alt="둥근 형태 A·B·C"><span class="zoom-badge" aria-hidden="true"></span></span>
-            </button>
-            <figcaption><b>둥근 형태 A·B·C</b>세 가지로 나눠 쓰는 규칙</figcaption>
-          </figure>
-          <figure class="shot">
-            <button class="shot-btn" type="button" aria-label="커브 라인 확대 보기" data-cap="커브 라인">
-              <span class="shot-frame shot-frame--contain" style="--ar:202/152"><img src="assets/img/c01-picto-curve.webp" width="202" height="152" loading="lazy" decoding="async" alt="커브 라인"><span class="zoom-badge" aria-hidden="true"></span></span>
-            </button>
-            <figcaption><b>커브 라인</b>반복 적용하는 선 규칙</figcaption>
-          </figure>
-          <figure class="shot">
-            <button class="shot-btn" type="button" aria-label="사람을 닮은 형태의 규칙 확대 보기" data-cap="사람을 닮은 형태의 규칙">
-              <span class="shot-frame shot-frame--contain" style="--ar:202/152"><img src="assets/img/c01-picto-people.webp" width="202" height="152" loading="lazy" decoding="async" alt="사람을 닮은 형태의 규칙"><span class="zoom-badge" aria-hidden="true"></span></span>
-            </button>
-            <figcaption><b>사람을 닮은 형태</b>머리와 몸으로 옮긴 규칙</figcaption>
-          </figure>
-        </div>
-      </div>
-      <figure class="col8 picto24 shot">
-        <span class="k">픽토그램 200종 — 대표 24종</span>
+      <figure class="col6 picto24 shot">
         <button class="shot-btn" type="button" aria-label="OK금융그룹 픽토그램 200종 중 대표 24종 그리드 확대 보기" data-cap="픽토그램 200종 중 대표 24종 — OK금융그룹 아이콘 시스템 · 1차 2016.06–10 · 2차 2017.03–05">
           <span class="shot-frame shot-frame--contain" style="--ar:1250/846"><img src="assets/img/c04-picto-24.webp" width="1250" height="846" loading="lazy" decoding="async" alt="OK금융그룹 픽토그램 200종 중 대표 24종 그리드"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
@@ -1010,12 +960,63 @@ em{font-style:normal}
 </section>
 
 
-<!-- ============================================================ 03 배구단 — 캠페인 · 팝업스토어 -->
-<section class="case case--light" id="case-03" data-gallery="g03" aria-labelledby="t03">
+<!-- ============================================================ 03 모션 — 핵심가치 ‘다시뛰자’ 아이콘 · 모션 -->
+<section class="case case--dark" id="case-03" data-gallery="g03" aria-labelledby="t03">
   <div class="wrap">
     <header class="sec-head">
-      <div class="sec-kicker"><span class="sec-no">03</span><span class="sec-tag">Campaign · Space · Sports</span><span class="sec-meta">OK금융그룹 · OK저축은행 · 2025.07 ~</span></div>
-      <h2 class="display" id="t03">브랜드가 경험이<br>되는 순간.</h2>
+      <div class="sec-kicker"><span class="sec-no">03</span><span class="sec-tag">Motion · Icon System</span><span class="sec-meta">OK금융그룹 · 2024.01 ~</span></div>
+      <h2 class="display" id="t03">가치에 형태를,<br>형태에 움직임을.</h2>
+      <p class="lead">포스터 한 장의 요청을 네 가지 가치의 아이콘 시스템과 모션으로 바꾼 판단.</p>
+      <p class="roleline"><span class="rl-k">Role / Collaboration</span><span class="rl-v">기획·아이콘·AI 3D·모션 직접 제작 · 조직문화팀 협업</span></p>
+    </header>
+
+    <div class="decide rv" role="group" aria-label="요청에서 판단으로">
+      <div class="decide-cell">
+        <span class="decide-k">요청 · Request</span>
+        <p class="decide-big">포스터 <span class="nb">1장</span></p>
+        <p class="decide-sub">핵심가치 네 가지를 알리는 사내 포스터</p>
+      </div>
+      <div class="decide-arrow" aria-hidden="true"><span>→</span></div>
+      <div class="decide-cell">
+        <span class="decide-k">판단 · Decision</span>
+        <p class="decide-big">4가지 가치 × <span class="nb">아이콘 시스템</span></p>
+        <ul class="decide-list">
+          <li><b>다른 시도</b><em><i class="sw sw1" aria-hidden="true"></i>육면체 — 차원이 다른 시도</em></li>
+          <li><b>시너지 창출</b><em><i class="sw sw2" aria-hidden="true"></i>무한대 ∞ — 협업과 소통</em></li>
+          <li><b>뛰어난 성과</b><em><i class="sw sw3" aria-hidden="true"></i>링 — 노력과 경쟁의 결과</em></li>
+          <li><b>자발적 행동</b><em><i class="sw sw4" aria-hidden="true"></i>삼각형 — 스스로 정한 방향</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid12 mv-grid rv">
+      <figure class="col8 mv-vid shot">
+        <span class="mv-frame">
+          <video id="cvLoop" autoplay muted loop playsinline preload="metadata" poster="assets/img/c01-loop-poster.webp" aria-label="다시뛰자 스크린세이버 16.8초 루프 — 다른 시도(육면체)">
+            <source src="assets/video/corevalue-screensaver-loop.mp4" type="video/mp4">
+          </video>
+        </span>
+        <figcaption><b>16.8초 무중단 루프 스크린세이버</b><span>첫 번째 가치 ‘다른 시도’ — 육면체가 차오르고 회전해 완성된다</span></figcaption>
+      </figure>
+      <div class="col4 mv-side">
+        <div class="result">
+          <span class="k">결과</span>
+          <p>포스터 1장의 요청이 아이콘 4종 · AI 활용 3D 그래픽 포스터 · 16.8초 무중단 루프 스크린세이버로 확장되어 사내에 배포됐다.</p>
+        </div>
+        <p class="mv-note">사내용 캠페인 — 외부 성과 수치는 두지 않았다. 16.8초 루프는 ‘다른 시도’ 구간만 떼어 만든 것이고, 전체 71초본에는 네 가지 가치와 ‘OK Again’ 엔드카드가 담겨 있다.</p>
+        <button class="mv-full" id="cvFullBtn" type="button">전체 71초본 보기 <span aria-hidden="true">↗</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================ 04 배구단 — 캠페인 · 팝업스토어 -->
+<section class="case case--light" id="case-04" data-gallery="g04" aria-labelledby="t04">
+  <div class="wrap">
+    <header class="sec-head">
+      <div class="sec-kicker"><span class="sec-no">04</span><span class="sec-tag">Campaign · Space · Sports</span><span class="sec-meta">OK금융그룹 · OK저축은행 · 2025.07 ~</span></div>
+      <h2 class="display" id="t04">브랜드가 경험이<br>되는 순간.</h2>
       <p class="lead">부산으로 연고지를 옮긴 읏맨 배구단의 연고지 이전 캠페인 — 유니폼·경기장·홈개막전·팝업스토어를 하나의 비주얼로 묶어 총괄 디렉션했습니다.</p>
       <p class="roleline"><span class="rl-k">Role / Collaboration</span><span class="rl-v">총괄 디렉션 · 유니폼·경기장·포스터·굿즈 50여 종 직접 제작 · 부산 팝업 일부 실행 외주 협업</span></p>
     </header>
@@ -1121,113 +1122,6 @@ em{font-style:normal}
 </section>
 
 
-<!-- ============================================================ 04 모션 — 핵심가치 ‘다시뛰자’ 아이콘 · 모션 -->
-<section class="case case--dark" id="case-04" data-gallery="g04" aria-labelledby="t04">
-  <div class="wrap">
-    <header class="sec-head">
-      <div class="sec-kicker"><span class="sec-no">04</span><span class="sec-tag">Motion · Icon System</span><span class="sec-meta">OK금융그룹 · 2024.01 ~</span></div>
-      <h2 class="display" id="t04">가치에 형태를,<br>형태에 움직임을.</h2>
-      <p class="lead">포스터 한 장의 요청을 네 가지 가치의 아이콘 시스템과 모션으로 바꾼 판단.</p>
-      <p class="roleline"><span class="rl-k">Role / Collaboration</span><span class="rl-v">기획·아이콘·AI 3D·모션 직접 제작 · 조직문화팀 협업</span></p>
-    </header>
-
-    <div class="decide rv" role="group" aria-label="요청에서 판단으로">
-      <div class="decide-cell">
-        <span class="decide-k">요청 · Request</span>
-        <p class="decide-big">포스터 <span class="nb">1장</span></p>
-        <p class="decide-sub">핵심가치 네 가지를 알리는 사내 포스터</p>
-      </div>
-      <div class="decide-arrow" aria-hidden="true"><span>→</span></div>
-      <div class="decide-cell">
-        <span class="decide-k">판단 · Decision</span>
-        <p class="decide-big">4가지 가치 × <span class="nb">아이콘 시스템</span></p>
-        <ul class="decide-list">
-          <li><b>다른 시도</b><em><i class="sw sw1" aria-hidden="true"></i>육면체</em></li>
-          <li><b>시너지 창출</b><em><i class="sw sw2" aria-hidden="true"></i>무한대 ∞</em></li>
-          <li><b>뛰어난 성과</b><em><i class="sw sw3" aria-hidden="true"></i>링</em></li>
-          <li><b>자발적 행동</b><em><i class="sw sw4" aria-hidden="true"></i>삼각형</em></li>
-        </ul>
-      </div>
-    </div>
-
-    <div class="sync rv" id="sync">
-    <div class="sync-stage">
-      <video id="cvLoop" muted loop playsinline preload="metadata" poster="assets/img/c01-loop-poster.webp" aria-label="다시뛰자 스크린세이버 16.8초 루프 — 다른 시도(육면체)">
-        <source src="assets/video/corevalue-screensaver-loop.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="sync-ctrl">
-      <button class="vbtn" id="cvPlay" type="button" aria-label="루프 영상 일시정지" aria-pressed="true"><span class="ico" aria-hidden="true"></span><span class="txt">일시정지</span></button>
-      <input class="scrub" id="cvScrub" type="range" min="0" max="16.83" step="0.01" value="0" aria-label="16.8초 루프 재생 시점">
-      <output class="sync-time" id="cvTime" for="cvScrub">0.0 / 16.8초</output>
-      <button class="sync-full" id="cvFullBtn" type="button">전체 71초본 보기 <span aria-hidden="true">↗</span></button>
-    </div>
-    <div class="sync-frames">
-      <div class="frames-group">
-        <p class="frames-h"><span class="trk">A</span> 다른 시도 — 큐브 <em>16.8초 루프 수록 · 프레임을 누르면 해당 시점으로 이동</em></p>
-        <ol class="frames" id="framesA">
-          <li><button class="fbtn" type="button" data-track="a" data-t="0.4" data-label="형태 등장"><span class="fthumb"><img src="assets/img/sb-01.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 01 — 형태 등장"></span><span class="fmeta"><b>01</b>형태 등장</span></button></li>
-          <li><button class="fbtn" type="button" data-track="a" data-t="2.2" data-label="사각형이 차오르며"><span class="fthumb"><img src="assets/img/sb-02.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 02 — 사각형이 차오르며"></span><span class="fmeta"><b>02</b>차오르며</span></button></li>
-          <li><button class="fbtn" type="button" data-track="a" data-t="3.6" data-label="회전 시작"><span class="fthumb"><img src="assets/img/sb-03.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 03 — 회전 시작"></span><span class="fmeta"><b>03</b>회전 시작</span></button></li>
-          <li><button class="fbtn" type="button" data-track="a" data-t="5.2" data-label="두 면으로 분할"><span class="fthumb"><img src="assets/img/sb-04.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 04 — 두 면으로 분할"></span><span class="fmeta"><b>04</b>분할</span></button></li>
-          <li><button class="fbtn" type="button" data-track="a" data-t="6.8" data-label="입체로 모이기"><span class="fthumb"><img src="assets/img/sb-05.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 05 — 입체로 모이기"></span><span class="fmeta"><b>05</b>입체로</span></button></li>
-          <li><button class="fbtn" type="button" data-track="a" data-t="8.6" data-label="육면체 완성"><span class="fthumb"><img src="assets/img/sb-06.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 06 — 육면체 완성"></span><span class="fmeta"><b>06</b>육면체 완성</span></button></li>
-        </ol>
-      </div>
-      <div class="frames-group">
-        <p class="frames-h"><span class="trk">B</span> 시너지 창출 — 무한대 <em>전체 71초본 수록 · 프레임을 누르면 전체 영상의 해당 시점으로 이동</em></p>
-        <ol class="frames" id="framesB">
-          <li><button class="fbtn" type="button" data-track="b" data-t="20.0" data-label="두 점 등장"><span class="fthumb"><img src="assets/img/sb-07.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 07 — 두 점 등장"></span><span class="fmeta"><b>07</b>두 점 등장</span></button></li>
-          <li><button class="fbtn" type="button" data-track="b" data-t="21.3" data-label="두 점에 링"><span class="fthumb"><img src="assets/img/sb-08.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 08 — 두 점에 링"></span><span class="fmeta"><b>08</b>두 점에 링</span></button></li>
-          <li><button class="fbtn" type="button" data-track="b" data-t="23.2" data-label="가까워지며"><span class="fthumb"><img src="assets/img/sb-09.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 09 — 가까워지며"></span><span class="fmeta"><b>09</b>가까워지며</span></button></li>
-          <li><button class="fbtn" type="button" data-track="b" data-t="24.4" data-label="합쳐지며 루프"><span class="fthumb"><img src="assets/img/sb-10.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 10 — 합쳐지며 루프"></span><span class="fmeta"><b>10</b>루프로</span></button></li>
-          <li><button class="fbtn" type="button" data-track="b" data-t="25.6" data-label="무한대 완성"><span class="fthumb"><img src="assets/img/sb-11.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 11 — 무한대 완성"></span><span class="fmeta"><b>11</b>무한대 완성</span></button></li>
-          <li><button class="fbtn" type="button" data-track="b" data-t="27.3" data-label="잔상 리플"><span class="fthumb"><img src="assets/img/sb-12.webp" width="183" height="123" loading="lazy" decoding="async" alt="스토리보드 프레임 12 — 잔상 리플"></span><span class="fmeta"><b>12</b>잔상 리플</span></button></li>
-        </ol>
-      </div>
-    </div>
-  </div>
-
-    <div class="motion-icons rv">
-      <div class="bhead"><span class="fig">Fig 01</span><h3>네 가지 가치 — 아이콘 4종</h3><p>가치의 문장을 그대로 형태로 옮겼다 · 클릭 시 확대</p></div>
-  <div class="icons4">
-    <figure class="icon-cell">
-      <button class="shot-btn icon-btn" type="button" aria-label="다른 시도 아이콘 확대 보기" data-cap="다른 시도 — 육면체 · 새로운 무대를 위해 차원이 다른 시도를 한다">
-        <span class="icon-frame"><img src="assets/img/c01-icon-1.webp" width="560" height="560" loading="lazy" decoding="async" alt="다른 시도 아이콘 — 육면체"><span class="zoom-badge" aria-hidden="true"></span></span>
-      </button>
-      <figcaption><b>다른 시도</b><span>육면체</span><p>새로운 무대를 위해 차원이 다른 시도를 한다</p></figcaption>
-    </figure>
-    <figure class="icon-cell">
-      <button class="shot-btn icon-btn" type="button" aria-label="시너지 창출 아이콘 확대 보기" data-cap="시너지 창출 — 무한대 ∞ · 혼자가 아닌 전체를 생각하며 협업하고 소통한다">
-        <span class="icon-frame"><img src="assets/img/c01-icon-2.webp" width="560" height="560" loading="lazy" decoding="async" alt="시너지 창출 아이콘 — 무한대 ∞"><span class="zoom-badge" aria-hidden="true"></span></span>
-      </button>
-      <figcaption><b>시너지 창출</b><span>무한대 ∞</span><p>혼자가 아닌 전체를 생각하며 협업하고 소통한다</p></figcaption>
-    </figure>
-    <figure class="icon-cell">
-      <button class="shot-btn icon-btn" type="button" aria-label="뛰어난 성과 아이콘 확대 보기" data-cap="뛰어난 성과 — 링 · 치열한 노력과 경쟁으로 뛰어난 성과를 창출한다">
-        <span class="icon-frame"><img src="assets/img/c01-icon-3.webp" width="560" height="560" loading="lazy" decoding="async" alt="뛰어난 성과 아이콘 — 링"><span class="zoom-badge" aria-hidden="true"></span></span>
-      </button>
-      <figcaption><b>뛰어난 성과</b><span>링</span><p>치열한 노력과 경쟁으로 뛰어난 성과를 창출한다</p></figcaption>
-    </figure>
-    <figure class="icon-cell">
-      <button class="shot-btn icon-btn" type="button" aria-label="자발적 행동 아이콘 확대 보기" data-cap="자발적 행동 — 삼각형 · 공동의 목표를 이루기 위해 스스로 고민하고 행동한다">
-        <span class="icon-frame"><img src="assets/img/c01-icon-4.webp" width="560" height="560" loading="lazy" decoding="async" alt="자발적 행동 아이콘 — 삼각형"><span class="zoom-badge" aria-hidden="true"></span></span>
-      </button>
-      <figcaption><b>자발적 행동</b><span>삼각형</span><p>공동의 목표를 이루기 위해 스스로 고민하고 행동한다</p></figcaption>
-    </figure>
-  </div>
-      <p class="note">‘차원이 다른’ 시도는 입체(육면체)로, 끊임없이 이어지는 협업은 멈추지 않는 무한대(∞)로, 겹친 노력과 경쟁의 결과는 링으로, 스스로 방향을 정해 움직이는 힘은 삼각형으로. 나란히 놓았을 때 한눈에 구분되고, 한 세트로 읽히는 네 형태를 골랐다.</p>
-    </div>
-
-    <div class="result rv">
-      <span class="k">결과</span>
-      <p>포스터 1장의 요청이 아이콘 4종 · AI 활용 3D 그래픽 포스터 · 16.8초 무중단 루프 스크린세이버로 확장되어 사내에 배포됐다.
-        <small>사내용 캠페인 — 외부 성과 수치는 두지 않았습니다. 16.8초 루프는 첫 번째 가치 ‘다른 시도’ 구간만 떼어 만든 것이고, 전체 71초본에는 네 가지 가치와 ‘OK Again’ 엔드카드가 담겨 있습니다.</small></p>
-    </div>
-  </div>
-</section>
-
-
 <!-- ============================================================ 부록 · APPENDIX -->
 <section class="appendix" id="appendix" aria-labelledby="tappendix">
   <div class="wrap">
@@ -1305,7 +1199,7 @@ em{font-style:normal}
   <div class="modal-box">
     <div class="modal-top"><span id="fullTitle">다시뛰자 — 전체 71초본 · 네 가지 가치와 OK Again</span><button class="modal-close" id="fullClose" type="button" aria-label="닫기 (ESC)">✕</button></div>
     <div class="modal-stage">
-      <video id="cvFull" controls playsinline preload="metadata" poster="assets/img/c01-loop-poster.webp">
+      <video id="cvFull" controls playsinline preload="none" poster="assets/img/c01-loop-poster.webp">
         <source src="assets/video/corevalue-screensaver-full.mp4" type="video/mp4">
       </video>
     </div>
@@ -1449,66 +1343,61 @@ em{font-style:normal}
   lbNext.addEventListener('click', function(){ show(gi+1); });
   lb.addEventListener('click', function(e){ if(e.target===lb) closeLb(); });
 
-  /* ---------------- video toggle helper (04 모션 섹션 안에서만 사용) */
-  function bindToggle(v, btn){
-    function setLbl(){
-      var paused=v.paused;
-      btn.querySelector('.txt').textContent = paused?'재생':'일시정지';
-      btn.setAttribute('aria-label', paused?'영상 재생':'영상 일시정지');
-      btn.setAttribute('aria-pressed', paused?'false':'true');
-      btn.classList.toggle('is-paused', paused);
-    }
-    btn.addEventListener('click', function(){
-      if(v.paused){ v.play().catch(function(){}); } else { v.pause(); }
+  /* ---------------- 01 서체 — 세그먼트 탭 (키보드 좌우 화살표) */
+  var tabs=[].slice.call(doc.querySelectorAll('.type-tab'));
+  function selectTab(tab, focus){
+    if(!tab) return;
+    tabs.forEach(function(t){
+      var on=(t===tab);
+      t.setAttribute('aria-selected', on?'true':'false');
+      t.setAttribute('tabindex', on?'0':'-1');
+      var p=doc.getElementById(t.getAttribute('aria-controls'));
+      if(p){ if(on){ p.hidden=false; } else { p.hidden=true; } }
     });
-    v.addEventListener('play', setLbl); v.addEventListener('pause', setLbl);
-    setLbl();
-    return setLbl;
+    if(focus) tab.focus();
+    revealInView();
   }
-  /* ---------------- videos: 04 모션 build (16.8s loop) + storyboard sync */
-  var v=doc.getElementById('cvLoop'), cvPlay=doc.getElementById('cvPlay'), scrub=doc.getElementById('cvScrub'), tOut=doc.getElementById('cvTime');
-  if(v && cvPlay){
-    var cvSetLbl=bindToggle(v, cvPlay);
-    var A_STEPS=[0.4,2.2,3.6,5.2,6.8,8.6];
-    var A_STARTS=[0,1.6,3.0,4.6,6.0,7.6];
-    var framesA=[].slice.call(doc.querySelectorAll('#framesA .fbtn'));
-    var framesB=[].slice.call(doc.querySelectorAll('#framesB .fbtn'));
-    var DUR=16.83;
-    function fmt(t){ return (Math.round(t*10)/10).toFixed(1); }
-    function updTime(){
-      var ct=v.currentTime||0;
-      if(scrub) scrub.value=ct;
-      if(tOut) tOut.textContent=fmt(ct)+' / 16.8초';
-      var idx=-1;
-      for(var i=0;i<A_STARTS.length;i++){ if(ct>=A_STARTS[i]) idx=i; }
-      framesA.forEach(function(b,i){
-        var on=(i===idx);
-        b.classList.toggle('is-active', on);
-        if(on){ b.setAttribute('aria-current','true'); } else { b.removeAttribute('aria-current'); }
-      });
-    }
-    v.addEventListener('timeupdate', updTime);
-    v.addEventListener('loadedmetadata', function(){ if(v.duration){ DUR=v.duration; scrub.max=DUR; } updTime(); });
-    scrub.addEventListener('input', function(){ v.currentTime=Math.min(DUR, parseFloat(scrub.value)||0); updTime(); });
-    framesA.forEach(function(b,i){
-      b.addEventListener('click', function(){
-        var t=parseFloat(b.getAttribute('data-t'))||A_STEPS[i]||0;
-        v.currentTime=t; v.play().catch(function(){}); updTime();
-      });
+  tabs.forEach(function(t,i){
+    t.addEventListener('click', function(){ selectTab(t,false); revealInView(); });
+    t.addEventListener('keydown', function(e){
+      var k=e.key, n=-1;
+      if(k==='ArrowRight'||k==='ArrowDown') n=(i+1)%tabs.length;
+      else if(k==='ArrowLeft'||k==='ArrowUp') n=(i-1+tabs.length)%tabs.length;
+      else if(k==='Home') n=0;
+      else if(k==='End') n=tabs.length-1;
+      if(n>=0){ e.preventDefault(); selectTab(tabs[n], true); }
     });
-    /* start/stop when in view (unless reduced motion or user paused) */
-    var userPaused=false;
-    cvPlay.addEventListener('click', function(){ userPaused = v.paused; });
-    if(reduce){ v.removeAttribute('autoplay'); v.pause(); }
+  });
+  if(tabs.length){ selectTab(doc.querySelector('.type-tab[aria-selected="true"]')||tabs[0], false); }
+  /* Hero 증거 타일 → 해당 서체 탭으로 진입 */
+  doc.addEventListener('click', function(e){
+    var a=e.target.closest?e.target.closest('[data-tab-target]'):null;
+    if(!a) return;
+    var tb=doc.getElementById('tab-'+a.getAttribute('data-tab-target'));
+    if(tb) selectTab(tb, false);
+    var href=a.getAttribute('href');
+    if(href && location.hash===href){
+      var tgt=doc.querySelector(href);
+      if(tgt) tgt.scrollIntoView();
+    }
+  }, true);
+
+  /* 서체 탭용 웹폰트 미리 준비 (숨김 패널 폰트 로딩 지연 방지) */
+  if(doc.fonts && doc.fonts.load){ ['16px OKChan','16px OKGung','16px OKDdung'].forEach(function(f){ try{ doc.fonts.load(f).catch(function(){}); }catch(e){} }); }
+
+  /* ---------------- 03 모션 — 16.8초 루프 (autoplay muted loop, 컨트롤 없음) */
+  var v=doc.getElementById('cvLoop');
+  if(v){
+    v.muted=true;
+    if(reduce){ v.removeAttribute('autoplay'); try{ v.pause(); }catch(e){} }
     else if('IntersectionObserver' in window){
       new IntersectionObserver(function(es){
         es.forEach(function(en){
-          if(en.isIntersecting){ if(!userPaused && !v.paused===false){} if(!userPaused) v.play().catch(function(){}); }
-          else { v.pause(); }
+          if(en.isIntersecting){ v.play().catch(function(){}); }
+          else { try{ v.pause(); }catch(e){} }
         });
-      }, {threshold:0.25}).observe(doc.getElementById('sync'));
+      }, {threshold:0.2}).observe(v);
     } else { v.play().catch(function(){}); }
-    updTime();
   }
 
   /* ---------------- full 71s video modal */
@@ -1535,9 +1424,6 @@ em{font-style:normal}
   if(fullBtn) fullBtn.addEventListener('click', function(){ openFull(0); });
   if(fullClose) fullClose.addEventListener('click', closeFull);
   modal.addEventListener('click', function(e){ if(e.target===modal) closeFull(); });
-  [].slice.call(doc.querySelectorAll('#framesB .fbtn')).forEach(function(b){
-    b.addEventListener('click', function(){ openFull(parseFloat(b.getAttribute('data-t'))||0); });
-  });
   doc.addEventListener('keydown', function(e){
     if(!modal.hidden){
       if(e.key==='Escape'){ e.preventDefault(); closeFull(); return; }
