@@ -22,13 +22,13 @@
   --dur-hover:180ms; --dur-card:280ms; --dur-section:520ms; --lift:10px;
 }
 /* dark contexts override text tokens */
-.case--dark,.chuca-card,.lb,.modal{
+.case--dark,.chuca-card,.lb{
   --ink:#F3F5F7; --sub:#A9B2BD; --muted:#7F8A97; --line:rgba(255,255,255,.14); --soft:rgba(255,255,255,.05);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 section[id],article[id]{scroll-margin-top:72px}
-html.lb-open,html.lb-open body,html.modal-open,html.modal-open body{overflow:hidden}
+html.lb-open,html.lb-open body{overflow:hidden}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font-family:'Pretendard',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR',sans-serif;font-size:17px;line-height:1.62;letter-spacing:-0.012em;word-break:keep-all;overflow-wrap:anywhere;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
 a{color:inherit;text-decoration:none}
@@ -411,17 +411,6 @@ em{font-style:normal}
 .lb-foot #lbCap{color:var(--ink);font-weight:600}
 .lb-hint{color:var(--muted);font-size:12px;white-space:nowrap}
 
-/* ---------------------------------------------------------- full video modal */
-.modal{position:fixed;inset:0;z-index:310;background:rgba(8,10,13,.93);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
-.modal-box{width:min(1040px,100%);background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
-.modal-top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 18px}
-.modal-top span{font-size:13.5px;font-weight:700}
-.modal-close{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);color:#fff;font-size:16px;display:grid;place-items:center}
-.modal-close:hover{background:rgba(255,255,255,.1)}
-.modal-stage{background:#000;aspect-ratio:16/9}
-.modal-stage video{width:100%;height:100%;display:block;object-fit:contain;background:#000}
-.modal-foot{padding:12px 18px 16px;font-size:12px;line-height:1.6;color:var(--sub)}
-
 /* ---------------------------------------------------------- 01 서체 : 과정 컷 영역 (추후 전후 비교 컷 2~3장을 바로 끼워 넣는 3컬럼 그리드) */
 .type-cuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,1.6vw,20px);margin-top:clamp(24px,3vw,40px)}
 .type-cuts:empty{display:none}
@@ -447,10 +436,6 @@ em{font-style:normal}
 /* ============================================================ v5 : 진짜 구조해체 — Hero 증거 3종 / 01 서체 탭 / 02 아이덴티티 2 figs / 03 모션 최소 / 04 배구단 */
 /* Hero — 배구단 스트립 제거, 서체·시스템 증거 3종 (오케이체 앱 UI · 읏맨체 Red Dot · 픽토그램 24종) */
 .hero-title{font-size:clamp(28px,2.9vw,41px);line-height:1.13}
-.hero-proof{margin-top:clamp(14px,1.5vw,20px);display:grid;max-width:520px;border-top:1px solid var(--ink)}
-.hero-proof li{display:flex;align-items:baseline;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:clamp(13px,.98vw,14.5px);line-height:1.4}
-.hero-proof li b{flex:0 0 auto;font-weight:800;color:var(--ink);letter-spacing:-.02em}
-.hero-proof li span{color:var(--sub);font-weight:600}
 .hero-grid{grid-template-columns:45fr 55fr;grid-template-areas:"copy visual";grid-template-rows:minmax(0,1fr)}
 .hero-row{grid-template-columns:1.05fr 1fr}
 .hero-tile--picto .hero-tile-frame{background:#fff}
@@ -492,14 +477,13 @@ em{font-style:normal}
 #case-01 .reddot svg{width:14px;height:14px;flex:0 0 auto}
 #case-01 .reddot small{font-weight:600;color:var(--sub);font-size:11.5px}
 
-.okey-visual{align-items:start}
-.okey-media{grid-column:span 6;display:flex;flex-direction:column;gap:clamp(12px,1.4vw,18px);min-width:0}
-.okey-text{grid-column:span 6;min-width:0}
+.okey-visual{align-items:center}
+.okey-media{grid-column:span 7;display:flex;flex-direction:column;gap:clamp(12px,1.4vw,18px);min-width:0}
+.okey-text{grid-column:span 5;min-width:0;display:flex;flex-direction:column;justify-content:center}
 .okey-media .shot-frame{background:#F6F7F9}
-.okey-text .pt:first-child{margin-top:0;padding-top:0;border-top:0}
-.okey-text .pt h4{font-size:clamp(16px,1.35vw,19px)}
-.okey-text .pt p{font-size:13.5px;line-height:1.62}
-.okey-text .tb-stamp{margin-top:12px}
+.okey-text .pt{margin:0;padding:0;border:0}
+.okey-text .pt+.pt{margin-top:clamp(16px,1.8vw,24px);padding-top:clamp(14px,1.6vw,20px);border-top:1px solid var(--line)}
+.okey-text .pt p{margin-top:7px;font-size:clamp(17px,1.5vw,21px);font-weight:700;line-height:1.5;letter-spacing:-.03em;color:var(--ink)}
 
 .eut-grid{align-items:start}
 .eut-left{grid-column:span 7;min-width:0;display:flex;flex-direction:column;gap:clamp(12px,1.4vw,18px)}
@@ -514,17 +498,10 @@ em{font-style:normal}
 .eut-g4 figcaption{margin-top:7px;font-size:11.5px;line-height:1.4}
 .eut-g4 figcaption b{font-size:12.5px}
 .eut-g4 figcaption span{font-size:11px}
-.eut-res{margin-top:0;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:12px;line-height:1.5;color:var(--sub)}
-.eut-res b{font-weight:700;color:var(--ink)}
-.eut-res small{font-size:11px;color:var(--muted)}
-.eut-right .pt:first-child{margin-top:0;padding-top:0;border-top:0}
-.eut-right .pt h4{font-size:clamp(15px,1.25vw,18px)}
-.eut-right .pt p{font-size:13px;line-height:1.6}
-.eut-right .tn-list{margin-top:12px;border-top:1px solid var(--line)}
-.eut-right .tn-list li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:12.5px;line-height:1.55;color:var(--sub)}
-.eut-right .tn-list li span{flex:0 0 auto;font-weight:800;color:var(--muted);font-variant-numeric:tabular-nums;font-size:10.5px;letter-spacing:.06em;padding-top:2px}
-.eut-right .tn-list li b{display:inline;color:var(--ink);font-weight:800;font-size:12.5px;margin-right:6px}
-.eut-right .tester{margin-top:14px;padding:clamp(14px,1.5vw,20px);border-radius:12px}
+.eut-right .pt{margin:0;padding:0;border:0}
+.eut-right .pt+.pt{margin-top:clamp(11px,1.2vw,15px);padding-top:clamp(10px,1.1vw,14px);border-top:1px solid var(--line)}
+.eut-right .pt p{margin-top:6px;font-size:clamp(14px,1.12vw,15.5px);font-weight:700;line-height:1.5;letter-spacing:-.02em;color:var(--ink)}
+.eut-right .tester{margin-top:clamp(14px,1.5vw,20px);padding:clamp(14px,1.5vw,20px);border-radius:12px}
 .eut-right .tester-head h4{font-size:clamp(14px,1.2vw,16px)}
 .eut-right .tester-voices button{height:30px;padding:0 12px;font-size:12px}
 .eut-right .tester-field{margin-top:10px}
@@ -548,7 +525,7 @@ em{font-style:normal}
 .id-figs .shot-frame{background:#fff;border:1px solid var(--line)}
 .id-figs figcaption{margin-top:9px}
 
-/* 03 모션 — 장치 1개(전체 71초본 모달) · figure 1개(16.8초 루프) */
+/* 03 모션 — 71초 스크린세이버 전체본 기본 노출: figure 1개 · 네이티브 컨트롤 */
 #case-03{padding-top:clamp(44px,4.4vw,68px);padding-bottom:clamp(40px,3.8vw,60px)}
 #case-03 .decide{margin-bottom:clamp(14px,1.5vw,20px);grid-template-columns:4fr 44px 8fr}
 #case-03 .decide-cell{padding:clamp(12px,1.2vw,16px) clamp(16px,1.8vw,24px)}
@@ -570,8 +547,6 @@ em{font-style:normal}
 .mv-side .result .k{white-space:normal}
 .mv-side .result p{font-size:clamp(14px,1.1vw,15.5px)}
 .mv-note{font-size:12px;line-height:1.6;color:var(--sub)}
-.mv-full{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;height:38px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--ink);white-space:nowrap;transition:background var(--dur-hover) var(--ease)}
-.mv-full:hover{background:rgba(255,255,255,.08)}
 
 /* 부록 — CHUCA 컴팩트 라이트 카드 */
 .chuca-compact{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:clamp(16px,2vw,28px);align-items:center;padding:clamp(12px,1.15vw,16px) clamp(18px,1.7vw,24px);background:#fff;border:1px solid var(--line);border-radius:14px;min-height:0}
@@ -643,7 +618,6 @@ em{font-style:normal}
   .type-facts,.id-facts{grid-template-columns:1fr}
   .type-facts div+div,.id-facts div+div{padding-left:0;border-left:0;border-top:1px solid var(--line)}
   .type-facts div,.id-facts div{padding:12px 0 13px}
-  .hero-proof li{font-size:13px}
   .hero-row{grid-template-columns:1.05fr 1fr;gap:8px}
   .hero-rd-pill{display:none}
   .hero-visual-cap{font-size:12px}
@@ -653,7 +627,6 @@ em{font-style:normal}
   .lb-prev{left:4px}.lb-next{right:4px}
   .lb-foot{flex-direction:column;align-items:flex-start;gap:6px}
   .lb-hint{white-space:normal}
-  .modal{padding:10px}
 }
 @media (max-width:420px){
   .hero-cta{max-width:none}
@@ -706,11 +679,6 @@ em{font-style:normal}
         <span class="hero-role">지원 직무 — 토스뱅크 <b>Visual Designer (Brand)</b></span>
       </div>
       <h1 class="hero-title">금융 앱의 글자부터<br>브랜드 시스템까지,<br><em>직접 정의합니다.</em></h1>
-      <ul class="hero-proof" aria-label="핵심 증거">
-        <li><b>오케이체</b><span>2024 금융 앱 UI 적용</span></li>
-        <li><b>읏맨체</b><span>Red Dot Award 2022 본상</span></li>
-        <li><b>픽토그램 200종</b><span>그룹 BI·CI 가이드</span></li>
-      </ul>
       <p class="hero-sub">타이포그래피부터 브랜드 시스템과 모션, 캠페인까지 — 문제를 정의하는 순간부터 최종 형태까지.</p>
       <div class="hero-cta">
         <a class="btn btn--dark" href="assets/docs/summary-kimheesup-portfolio-tossbank.pdf" target="_blank" rel="noopener">요약 PDF <span aria-hidden="true">↗</span></a>
@@ -773,15 +741,9 @@ em{font-style:normal}
 
       <div class="grid12 okey-visual rv">
         <div class="okey-media">
-          <figure class="okey-app shot">
-            <button class="shot-btn" type="button" aria-label="오케이체 금융 앱 UI 적용 화면 확대 보기" data-cap="오케이체 — 금융 앱 UI 적용 · 2024 · 숫자·금액·버튼 라벨">
-              <span class="shot-frame shot-frame--contain" style="--ar:516/228"><img src="assets/img/c03-okey-app-wide.webp" width="516" height="228" loading="eager" decoding="async" alt="오케이체가 적용된 금융 앱 UI 화면 — 모바일 컷"><span class="zoom-badge" aria-hidden="true"></span></span>
-            </button>
-            <figcaption><b>금융 앱 UI 적용</b><span>2024 · 숫자·금액·버튼 라벨</span></figcaption>
-          </figure>
           <figure class="okey-spec shot">
             <button class="shot-btn" type="button" aria-label="오케이체 스페시멘 확대 보기" data-cap="오케이체 스페시멘 — 더 쓰기 쉽고 더 읽기 쉬운 오케이체 · 라운드 마감과 고딕 기본형의 균형">
-              <span class="shot-frame shot-frame--contain" style="--ar:747/400"><img src="assets/img/c03-okey-specimen.webp" width="747" height="400" loading="lazy" decoding="async" alt="오케이체 스페시멘 — 더 쓰기 쉽고 더 읽기 쉬운 오케이체"><span class="zoom-badge" aria-hidden="true"></span></span>
+              <span class="shot-frame shot-frame--contain" style="--ar:747/400"><img src="assets/img/c03-okey-specimen.webp" width="747" height="400" loading="eager" decoding="async" alt="오케이체 스페시멘 — 더 쓰기 쉽고 더 읽기 쉬운 오케이체"><span class="zoom-badge" aria-hidden="true"></span></span>
             </button>
             <figcaption><b>오케이체 스페시멘</b><span>라운드 마감과 고딕 기본형의 균형</span></figcaption>
           </figure>
@@ -789,24 +751,11 @@ em{font-style:normal}
         <div class="okey-text">
           <div class="pt">
             <span class="k">문제</span>
-            <h4>금융 앱 한 화면에 긴 숫자, 짧은 라벨, 안내 문장이 함께 놓인다.</h4>
-            <p>신뢰는 고딕의 곧은 골격에서, 친근함은 라운드 마감에서 나온다고 보고 — 두 성격을 어느 비율로 섞을지가 리뉴얼의 첫 질문이었다.</p>
+            <p>금융 앱 한 화면에 긴 숫자, 짧은 라벨, 안내 문장이 함께 놓인다.</p>
           </div>
           <div class="pt">
             <span class="k">결정</span>
-            <h4>획의 골격은 고딕 기본형으로 두고, 획 끝과 모서리에만 라운드 마감을 적용했다.</h4>
-            <p>글자 전체를 둥글게 만들면 금융 앱의 숫자가 가벼워진다. 골격은 그대로 두고 마감의 비율만 조정해 신뢰와 친근함을 한 서체 안에 두었다.</p>
-          </div>
-          <div class="pt">
-            <span class="k">기준</span>
-            <h4>“더 쓰기 쉽고 더 읽기 쉬운 오케이체”</h4>
-            <p>서체 리뉴얼의 기획·제안을 총괄하고, 글자 제작은 엉뚱상상(윤디자인그룹)과 협업했다. 오케이체는 2024년 금융 앱 UI에 적용됐다.</p>
-          </div>
-          <div class="pt">
-            <span class="k">적용</span>
-            <h4>숫자·금액·버튼 라벨이 실제 앱 화면에서 읽히는지 확인했다.</h4>
-            <p>잔액·거래 내역 같은 긴 숫자와 짧은 버튼 라벨이 같은 서체로 읽히는지 화면 단위로 확인했다.</p>
-            <span class="tb-stamp">오케이체 완료·적용 2024 — 최근 3년 이내 작업</span>
+            <p>골격은 고딕 기본형으로, 획 끝과 모서리에만 라운드 마감을 적용했다.</p>
           </div>
         </div>
       </div>
@@ -819,7 +768,7 @@ em{font-style:normal}
         <div>
           <span class="type-tag">캐릭터 서체 — 읏맨의 세 가지 목소리</span>
           <h3 class="h2b">읏맨체</h3>
-          <p class="type-sub">하나의 캐릭터, 세 가지 목소리 · 2021.06 ~ 2022.05 · 2022.05.15 무료 배포</p>
+          <p class="type-sub">하나의 캐릭터, 세 가지 목소리 · 2021.06 ~ 2022.05</p>
         </div>
         <div class="type-badges">
           <span class="reddot"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.4" fill="currentColor"/></svg>Red Dot Award 2022 본상 <small>— 읏맨체</small></span>
@@ -869,26 +818,27 @@ em{font-style:normal}
               <figcaption><b>Red Dot 2022</b><span>읏맨체 본상</span></figcaption>
             </figure>
           </div>
-          <p class="eut-res"><span><b>2022 Red Dot Award 본상</b> — 전용 서체 ‘읏맨체’</span><span><b>2022.05.15</b> 무료 배포</span><span><b>한글 2,350자 · 라틴 94자 · KS 심볼 986자 · 딩벳 15자</b> <small>(타이포그래피 서울 2022.08.18)</small></span></p>
         </div>
 
         <div class="eut-right">
           <div class="pt">
-            <span class="k">문제 정의 · 사고 흐름</span>
-            <h4>캐릭터의 말투를 굵기 위계로는 담을 수 없다.</h4>
-            <p>읏맨은 표정과 말투가 캐릭터의 정체성이다. 서체를 굵기로만 나누면 말투는 남지 않는다. 같은 문장을 ‘힘차게’, ‘진지하게’, ‘귀엽게’ 말하는 세 가지 목소리로 나누고, 자소에 캐릭터의 표정을 반영했다.</p>
+            <span class="k">문제</span>
+            <p>캐릭터의 말투는 굵기 위계로는 담을 수 없다.</p>
           </div>
-          <ol class="tn-list">
-            <li><span>01</span><div><b>목소리를 기준으로 나눈다</b>굵기 대신 감정의 종류로 세 패밀리를 만들었다. 읏찬체는 힘찬 순간, 읏궁체는 진지한 순간, 읏뚱체는 귀여운 순간의 목소리를 맡는다.</div></li>
-            <li><span>02</span><div><b>자형에 캐릭터를 반영한다</b>‘ㅇ’ 꼴에 당근 머리 모티프를 넣은 읏뚱체, ‘ㅅ·ㅈ·ㅊ’의 세로 모임을 받침 유무에 따라 다르게 그린 읏찬체, 궁서체의 붓결을 일부 차용한 읏궁체.</div></li>
-            <li><span>03</span><div><b>세 목소리를 한 세트로 낸다</b>한글 2,350자 · 라틴 94자 · KS 심볼 986자 · 딩벳 15자. 2022.05.15 무료 배포, 2022 Red Dot Award 본상.</div></li>
-          </ol>
+          <div class="pt">
+            <span class="k">3가지 목소리</span>
+            <p>읏찬체 · 읏궁체 · 읏뚱체 — 힘차게, 진지하게, 귀엽게. 굵기 대신 말투로 나눈 세 목소리.</p>
+          </div>
+          <div class="pt">
+            <span class="k">결과</span>
+            <p>2022 Red Dot Award 본상 · 2022.05.15 무료 배포</p>
+          </div>
 
           <div class="tester" id="tester">
             <div class="tester-head">
               <div>
                 <span class="k">Voice Tester</span>
-                <h4>세 목소리로 같은 문장을 비교해 보세요.</h4>
+                <h4>같은 문장, 세 가지 목소리</h4>
               </div>
               <div class="tester-voices" role="group" aria-label="읏맨체 목소리 선택">
                 <button type="button" data-voice="chan" aria-pressed="true">읏찬체</button>
@@ -901,7 +851,7 @@ em{font-style:normal}
               <input id="testerText" type="text" value="은행을 정의하는 은행" maxlength="28" autocomplete="off" spellcheck="false">
             </div>
             <output class="tester-stage" id="testerStage" data-voice="chan" aria-live="polite">은행을 정의하는 은행</output>
-            <p class="tester-cap">기본 문구 · 글자는 읏맨체 3종 원본(웹폰트)으로 조판합니다.</p>
+            <p class="tester-cap">읏맨체 3종 원본 웹폰트로 조판</p>
           </div>
         </div>
       </div>
@@ -992,19 +942,18 @@ em{font-style:normal}
     <div class="grid12 mv-grid rv">
       <figure class="col8 mv-vid shot">
         <span class="mv-frame">
-          <video id="cvLoop" autoplay muted loop playsinline preload="metadata" poster="assets/img/c01-loop-poster.webp" aria-label="다시뛰자 스크린세이버 16.8초 루프 — 다른 시도(육면체)">
-            <source src="assets/video/corevalue-screensaver-loop.mp4" type="video/mp4">
+          <video id="cvFull" autoplay muted loop playsinline controls preload="metadata" poster="assets/img/c01-loop-poster.webp" aria-label="다시뛰자 스크린세이버 71초 전체본 — 다른 시도(3D 큐브)·시너지 창출·뛰어난 성과·자발적 행동과 OK Again">
+            <source src="assets/video/corevalue-screensaver-full.mp4" type="video/mp4">
           </video>
         </span>
-        <figcaption><b>16.8초 무중단 루프 스크린세이버</b><span>첫 번째 가치 ‘다른 시도’ — 육면체가 차오르고 회전해 완성된다</span></figcaption>
+        <figcaption><b>71초 스크린세이버 전체본 (다른 시도 3D 큐브 구간 포함)</b><span>네 가지 가치 → ‘OK Again’ 엔드카드 · 컨트롤로 구간 이동</span></figcaption>
       </figure>
       <div class="col4 mv-side">
         <div class="result">
           <span class="k">결과</span>
-          <p>포스터 1장의 요청이 아이콘 4종 · AI 활용 3D 그래픽 포스터 · 16.8초 무중단 루프 스크린세이버로 확장되어 사내에 배포됐다.</p>
+          <p>포스터 1장의 요청이 아이콘 4종 · AI 활용 3D 그래픽 포스터 · 71초 스크린세이버(네 가지 가치 + OK Again)로 확장되어 사내에 배포됐다.</p>
         </div>
-        <p class="mv-note">사내용 캠페인 — 외부 성과 수치는 두지 않았다. 16.8초 루프는 ‘다른 시도’ 구간만 떼어 만든 것이고, 전체 71초본에는 네 가지 가치와 ‘OK Again’ 엔드카드가 담겨 있다.</p>
-        <button class="mv-full" id="cvFullBtn" type="button">전체 71초본 보기 <span aria-hidden="true">↗</span></button>
+        <p class="mv-note">사내용 캠페인 — 외부 성과 수치는 두지 않았다. 71초 스크린세이버 전체본은 다른 시도(3D 큐브) 구간부터 네 가지 가치와 ‘OK Again’ 엔드카드까지 담고 있다. 0:00 다른 시도 · 0:18 시너지 창출 · 0:36 뛰어난 성과 · 0:53 자발적 행동 → OK Again.</p>
       </div>
     </div>
   </div>
@@ -1194,19 +1143,6 @@ em{font-style:normal}
   <div class="lb-foot"><span id="lbCap"></span><span class="lb-hint">← → 이전·다음 · ESC 또는 바깥 클릭으로 닫기</span></div>
 </div>
 
-<!-- full 71s video modal -->
-<div class="modal" id="fullModal" role="dialog" aria-modal="true" aria-labelledby="fullTitle" hidden>
-  <div class="modal-box">
-    <div class="modal-top"><span id="fullTitle">다시뛰자 — 전체 71초본 · 네 가지 가치와 OK Again</span><button class="modal-close" id="fullClose" type="button" aria-label="닫기 (ESC)">✕</button></div>
-    <div class="modal-stage">
-      <video id="cvFull" controls playsinline preload="none" poster="assets/img/c01-loop-poster.webp">
-        <source src="assets/video/corevalue-screensaver-full.mp4" type="video/mp4">
-      </video>
-    </div>
-    <div class="modal-foot">0:00–0:17 다른 시도 · 0:18–0:35 시너지 창출 · 0:36–0:52 뛰어난 성과 · 0:53–1:11 자발적 행동 → OK Again</div>
-  </div>
-</div>
-
 <script>
 (function(){
   'use strict';
@@ -1385,8 +1321,8 @@ em{font-style:normal}
   /* 서체 탭용 웹폰트 미리 준비 (숨김 패널 폰트 로딩 지연 방지) */
   if(doc.fonts && doc.fonts.load){ ['16px OKChan','16px OKGung','16px OKDdung'].forEach(function(f){ try{ doc.fonts.load(f).catch(function(){}); }catch(e){} }); }
 
-  /* ---------------- 03 모션 — 16.8초 루프 (autoplay muted loop, 컨트롤 없음) */
-  var v=doc.getElementById('cvLoop');
+  /* ---------------- 03 모션 — 71초 스크린세이버 전체본 (autoplay muted loop, 네이티브 컨트롤) */
+  var v=doc.getElementById('cvFull');
   if(v){
     v.muted=true;
     if(reduce){ v.removeAttribute('autoplay'); try{ v.pause(); }catch(e){} }
@@ -1400,44 +1336,7 @@ em{font-style:normal}
     } else { v.play().catch(function(){}); }
   }
 
-  /* ---------------- full 71s video modal */
-  var modal=doc.getElementById('fullModal'), fullV=doc.getElementById('cvFull'), fullClose=doc.getElementById('fullClose'), fullBtn=doc.getElementById('cvFullBtn');
-  var fullLastFocus=null;
-  function seekFull(t){
-    function go(){ try{ if(t) fullV.currentTime=t; }catch(e){} try{ fullV.play().catch(function(){}); }catch(e){} }
-    if(fullV.readyState>=1){ go(); }
-    else {
-      fullV.addEventListener('loadedmetadata', function once(){ fullV.removeEventListener('loadedmetadata', once); go(); });
-      try{ fullV.load(); }catch(e){}
-    }
-  }
-  function openFull(t){
-    if(!modal.hidden) return;
-    fullLastFocus=doc.activeElement;
-    modal.hidden=false; html.classList.add('modal-open');
-    fullClose.focus();
-    seekFull(t);
-  }
-  function closeFull(){
-    if(modal.hidden) return;
-    try{ fullV.pause(); }catch(e){}
-    modal.hidden=true; html.classList.remove('modal-open');
-    if(fullLastFocus && fullLastFocus.focus) fullLastFocus.focus();
-  }
-  if(fullBtn) fullBtn.addEventListener('click', function(){ openFull(0); });
-  if(fullClose) fullClose.addEventListener('click', closeFull);
-  modal.addEventListener('click', function(e){ if(e.target===modal) closeFull(); });
   doc.addEventListener('keydown', function(e){
-    if(!modal.hidden){
-      if(e.key==='Escape'){ e.preventDefault(); closeFull(); return; }
-      if(e.key==='Tab'){
-        var f=[fullClose, fullV];
-        var idx=f.indexOf(doc.activeElement);
-        e.preventDefault();
-        f[(idx+(e.shiftKey?-1:1)+f.length)%f.length].focus();
-        return;
-      }
-    }
     if(lb.hidden) return;
     if(e.key==='Escape'){ e.preventDefault(); closeLb(); }
     else if(e.key==='ArrowRight'){ e.preventDefault(); show(gi+1); }
