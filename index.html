@@ -4,8 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>김희섭 · Kim Heesup — Visual Designer (Brand) Portfolio</title>
-<meta name="description" content="김희섭 — Visual Designer (Brand). 금융 앱의 글자부터 브랜드 시스템까지, 직접 정의합니다. 타이포그래피부터 아이덴티티, 모션, 캠페인까지 — 오케이체·읏맨체 전용 서체, OK금융그룹 CI·픽토그램 200종, 핵심가치 ‘다시뛰자’ 아이콘 시스템·모션, 부산 OK저축은행 읏맨 배구단 캠페인.">
+<meta name="description" content="김희섭 — Visual Designer (Brand). 금융 앱의 글자부터 브랜드 시스템까지, 기준을 정의합니다. 서체, 아이덴티티, 모션, 캠페인을 문제 정의부터 최종 형태까지 — 오케이체·읏맨체 전용 서체, OK금융그룹 CI·픽토그램 200종, 핵심가치 ‘다시뛰자’ 아이콘 시스템·모션, 부산 OK저축은행 읏맨 배구단 캠페인.">
 <meta name="theme-color" content="#FFFFFF">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="김희섭 · Kim Heesup Portfolio">
+<meta property="og:title" content="김희섭 · Kim Heesup — Visual Designer (Brand) Portfolio">
+<meta property="og:description" content="서체, 아이덴티티, 모션, 캠페인을 문제 정의부터 최종 형태까지. 토스뱅크 Visual Designer (Brand) 지원 포트폴리오.">
+<meta property="og:url" content="https://heesup00.github.io/portfolio-toss-bank/">
+<meta property="og:image" content="https://heesup00.github.io/portfolio-toss-bank/assets/img/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230D0F12'/%3E%3Ctext x='16' y='22.5' font-family='Arial' font-size='16' font-weight='800' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 <style>
 @font-face{font-family:'Pretendard';src:url('assets/fonts/PretendardVariable.woff2') format('woff2');font-weight:45 920;font-display:swap}
@@ -93,8 +102,7 @@ em{font-style:normal}
 .hero-grid{position:relative;width:100%;min-height:calc(100svh - var(--nav-h));display:grid;grid-template-columns:45fr 55fr;grid-template-areas:"copy visual" "strip strip";grid-template-rows:minmax(0,1fr) auto}
 .hero-copy{grid-area:copy;display:flex;flex-direction:column;justify-content:center;padding:clamp(24px,3vw,44px) clamp(20px,2.4vw,36px) clamp(20px,2.4vw,36px) max(var(--pad),calc((100vw - var(--maxw))/2));min-width:0}
 .hero-meta{display:flex;flex-direction:column;gap:6px}
-.hero-label{font-size:11.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.hero-role{font-size:12.5px;font-weight:600;color:var(--sub)}
+.hero-role{font-size:15px;font-weight:600;color:var(--sub)}
 .hero-role b{font-weight:800;color:var(--ink)}
 .hero-title{margin-top:clamp(12px,1.4vw,18px);font-size:clamp(30px,3.1vw,44px);font-weight:800;line-height:1.14;letter-spacing:-0.04em}
 .hero-title em{color:var(--ink);border-bottom:3px solid var(--ink);padding-bottom:1px}
@@ -102,7 +110,7 @@ em{font-style:normal}
 .hero-cta{margin-top:clamp(16px,1.7vw,22px);display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:360px}
 .hero-cta .btn{padding:0 14px}
 
-/* hero — 읽히는 크기의 실증: 오케이체 금융 앱 UI(대) + 읏맨체 Red Dot 실물 + 스페시멘(소) */
+/* hero — 일기 좋은 크기의 실증: 오케이체 금융 앱 UI(대) + 읏맨체 Red Dot 실물 + 견본(소) */
 .hero-visual{grid-area:visual;display:flex;flex-direction:column;justify-content:center;padding:clamp(14px,1.6vw,22px) max(var(--pad),calc((100vw - var(--maxw))/2)) clamp(12px,1.4vw,18px) clamp(18px,2vw,28px);min-width:0}
 .hero-plate{display:flex;flex-direction:column;gap:10px;padding:clamp(10px,1vw,13px);border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:0 18px 40px -32px rgba(25,31,40,.28)}
 .hero-step,.hero-tile{display:flex;flex-direction:column;gap:6px;min-width:0}
@@ -346,7 +354,7 @@ em{font-style:normal}
 .pn-date{margin-top:6px;font-size:12.5px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
 .pn p:last-child{margin-top:8px;font-size:14px;line-height:1.6;color:var(--sub)}
 .pn small{font-size:11.5px;color:var(--muted)}
-.statline{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
+.statline{display:grid;grid-template-columns:1.3fr 1fr .9fr 1fr;gap:0;border-top:1px solid var(--ink);border-bottom:1px solid var(--line)}
 .statline div{padding:18px 16px 20px 0}
 .statline div+div{padding-left:16px;border-left:1px solid var(--line)}
 .statline b{display:block;font-size:clamp(22px,2.4vw,34px);font-weight:800;letter-spacing:-0.04em;line-height:1.1;font-variant-numeric:tabular-nums}
@@ -452,11 +460,11 @@ em{font-style:normal}
 
 /* 01 서체 — 세그먼트 탭 전환 */
 #case-01{padding-top:clamp(40px,4vw,64px);padding-bottom:clamp(56px,5.2vw,84px)}
-#case-01 .sec-head,#case-02 .sec-head,#case-03 .sec-head{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);column-gap:clamp(24px,4vw,64px);align-items:start;max-width:var(--maxw);margin-bottom:clamp(14px,1.6vw,22px)}
-#case-01 .sec-head .sec-kicker,#case-02 .sec-head .sec-kicker,#case-03 .sec-head .sec-kicker{grid-column:1/-1}
-#case-01 .sec-head .display,#case-02 .sec-head .display,#case-03 .sec-head .display{grid-column:1;grid-row:2/span 2;margin-top:10px}
-#case-01 .sec-head .lead,#case-02 .sec-head .lead,#case-03 .sec-head .lead{grid-column:2;grid-row:2;margin-top:0;font-size:clamp(14px,1.1vw,16.5px);max-width:none}
-#case-01 .sec-head .roleline,#case-02 .sec-head .roleline,#case-03 .sec-head .roleline{grid-column:2;grid-row:3;margin-top:10px}
+#case-01 .sec-head,#case-02 .sec-head,#case-03 .sec-head,#case-04 .sec-head{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,1fr);column-gap:clamp(24px,4vw,64px);align-items:start;max-width:var(--maxw);margin-bottom:clamp(14px,1.6vw,22px)}
+#case-01 .sec-head .sec-kicker,#case-02 .sec-head .sec-kicker,#case-03 .sec-head .sec-kicker,#case-04 .sec-head .sec-kicker{grid-column:1/-1}
+#case-01 .sec-head .display,#case-02 .sec-head .display,#case-03 .sec-head .display,#case-04 .sec-head .display{grid-column:1;grid-row:2/span 2;margin-top:10px}
+#case-01 .sec-head .lead,#case-02 .sec-head .lead,#case-03 .sec-head .lead,#case-04 .sec-head .lead{grid-column:2;grid-row:2;margin-top:0;font-size:clamp(14px,1.1vw,16.5px);max-width:none}
+#case-01 .sec-head .roleline,#case-02 .sec-head .roleline,#case-03 .sec-head .roleline,#case-04 .sec-head .roleline{grid-column:2;grid-row:3;margin-top:10px}
 
 .type-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--ink);border-bottom:1px solid var(--line);margin-bottom:clamp(16px,1.8vw,26px)}
 .type-facts div{padding:11px 18px 13px 0;min-width:0}
@@ -640,7 +648,7 @@ em{font-style:normal}
   .hero-grid{grid-template-columns:1fr;grid-template-areas:"copy" "visual";grid-template-rows:auto auto;min-height:0}
   .hero-copy{padding:28px 24px 16px 24px}
   .hero-visual{padding:4px 24px 22px 24px}
-  #case-01 .sec-head,#case-02 .sec-head,#case-03 .sec-head{display:block}
+  #case-01 .sec-head,#case-02 .sec-head,#case-03 .sec-head,#case-04 .sec-head{display:block}
   .okey-media,.okey-text,.eut-left,.eut-right,.mv-vid,.mv-side{grid-column:auto}
   .id-rules{grid-template-columns:1fr;gap:14px}
   .eut-g4{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
@@ -685,6 +693,91 @@ em{font-style:normal}
   .hero-cta{max-width:none}
   .statline b{font-size:24px}
 }
+
+/* ============================================================ v10 : Type Scale 43/32/22 · 17 · 13 · 12 · 28  + 옵션 C(Aha) + 04 3그룹 + 잘림 처방 */
+:root{--fs-display:44px;--fs-h2:32px;--fs-h3:22px;--fs-body:17px;--fs-cap:13px;--fs-label:12px;--fs-num:28px;--cap:#4E5968}
+.case--dark,.chuca-card,.lb{--cap:#A9B2BD}
+
+/* ---- 헤더 미니멀 (국문 이름만 16/700) */
+.brand b{font-size:16px;font-weight:700;letter-spacing:-0.02em}
+
+/* ---- Hero 이름 배치 (옵션 C) */
+.hero-name{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;font-size:22px;font-weight:800;letter-spacing:-0.03em;line-height:1.2;color:var(--ink)}
+.hero-name .hn-en{font-size:13px;font-weight:600;letter-spacing:0;color:var(--muted)}
+.hero-role{font-size:15px;font-weight:600;color:var(--sub)}
+
+/* ---- Display / H2 / H3 / Number */
+.hero-title{font-size:var(--fs-display);line-height:1.16;font-weight:800;letter-spacing:-0.04em;text-wrap:balance}
+.display{font-size:var(--fs-h2);line-height:1.2;font-weight:800;letter-spacing:-0.04em;text-wrap:balance}
+.display--sm{font-size:var(--fs-h3)}
+.h3,.h2b,.bhead h3,.pt h4,.app-text h4,.chuca-compact h3,.vg-title{font-size:var(--fs-h3);line-height:1.35;font-weight:800;letter-spacing:-0.03em;text-wrap:balance}
+.type-facts b,.id-facts b,.statline b{font-size:var(--fs-num);font-weight:800;line-height:1.15;letter-spacing:-0.035em}
+
+/* ---- Lead / Body / Emphasis */
+.lead,.hero-sub{font-size:var(--fs-body);line-height:1.6;color:var(--sub)}
+.lead{max-width:680px}
+#case-01 .sec-head .lead,#case-02 .sec-head .lead,#case-03 .sec-head .lead,#case-04 .sec-head .lead{font-size:var(--fs-body);max-width:none}
+.pt p,.id-rules .pt p,.story2 .col6 p,.bhead p,.proc-left p,.ci-story p,.app-text p,.note,.ch-2,.result p,.mv-side .result p,.chuca-compact p{font-size:var(--fs-body);line-height:1.6}
+.result p{font-weight:600;line-height:1.55}
+.okey-text .pt p,.eut-right .pt p{font-size:var(--fs-body);font-weight:700;line-height:1.5}
+
+/* ---- Caption / Label */
+.shot figcaption,.shot figcaption b{font-size:var(--fs-cap)}
+.shot figcaption span,.shot figcaption p{font-size:var(--fs-cap);color:var(--cap)}
+.mv-vid figcaption,.mv-vid figcaption b{font-size:var(--fs-cap)}
+.mv-vid figcaption span{font-size:var(--fs-cap);color:var(--cap)}
+.hero-visual-cap{font-size:var(--fs-cap)}
+.hero-visual-cap .k{font-size:var(--fs-label)}
+.id-motifs figcaption,.id-motifs figcaption b{font-size:var(--fs-cap)}
+.eut-g4 figcaption,.eut-g4 figcaption b{font-size:var(--fs-cap)}
+.k,.decide-k,.sec-kicker,.type-tag,.appendix-head .sec-tag,.contact .sec-tag,.tester-field label,.rl-k,.bhead .fig,.chuca-compact .cc-k,.c-link small{font-size:var(--fs-label);font-weight:700}
+.c-link small{width:64px}
+.type-facts span,.id-facts span,.statline span,.type-year,.type-collab,.fineline,.mv-note,.decide-sub,#case-03 .decide-sub,.sec-meta{font-size:var(--fs-cap)}
+.statline small,.type-facts em{font-size:var(--fs-label)}
+.type-facts em{color:var(--cap)}
+.fineline,.mv-note{color:var(--cap)}
+
+/* ---- H3급 보조 제목 */
+.decide-big,#case-03 .decide-big{font-size:var(--fs-h3);line-height:1.3}
+.decide-list b{font-size:15px}
+.decide-list em,#case-03 .decide-list em{font-size:var(--fs-cap)}
+
+/* ---- 줄바꿈 · 잘림 처방 */
+.nb{white-space:nowrap;text-wrap:nowrap;overflow-wrap:normal}
+.statline small .nb,.type-facts em .nb{display:inline;margin-top:0;font-size:inherit;color:inherit;line-height:inherit}
+.oneline .ol-left .ol-k{flex:0 0 auto;white-space:nowrap}
+.tester-stage{white-space:normal;overflow:visible;overflow-wrap:anywhere;text-overflow:clip;height:auto}
+.hero-sub,.lead,.pt p,.story2 p,.vg-desc{text-wrap:pretty}
+
+/* ---- 04 3그룹 소제목 */
+.vol-group+.vol-group{margin-top:clamp(40px,4.4vw,72px)}
+.vg-head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 20px;padding-top:16px;border-top:1px solid var(--line);margin-bottom:clamp(14px,1.6vw,20px)}
+.vg-title{min-width:0}
+.vg-meta{margin-left:auto;font-size:var(--fs-cap);font-weight:600;color:var(--cap);font-variant-numeric:tabular-nums;letter-spacing:-.005em}
+.vg-desc{margin:-6px 0 16px;font-size:15px;line-height:1.6;color:var(--sub)}
+.popup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.popup-grid>*{grid-column:auto!important}
+.vol-group .bento{margin-bottom:0}
+
+@media (max-width:900px){
+  #case-03 .decide{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .decide-list{grid-template-columns:1fr}
+  .hero-name{font-size:18px}
+  .hero-name .hn-en{font-size:12px}
+  .hero-role{font-size:14px}
+  .hero-title{font-size:28px}
+  .display{font-size:24px}
+  .h3,.h2b,.bhead h3,.pt h4,.app-text h4,.chuca-compact h3,.vg-title,.decide-big,#case-03 .decide-big{font-size:18px}
+  .lead,.hero-sub,#case-01 .sec-head .lead,#case-02 .sec-head .lead,#case-03 .sec-head .lead,#case-04 .sec-head .lead,.pt p,.id-rules .pt p,.story2 .col6 p,.bhead p,.proc-left p,.ci-story p,.app-text p,.note,.ch-2,.result p,.mv-side .result p,.chuca-compact p,.okey-text .pt p,.eut-right .pt p{font-size:15px}
+  .type-facts b,.id-facts b,.statline b{font-size:22px}
+  .shot figcaption,.shot figcaption b,.shot figcaption span,.shot figcaption p,.mv-vid figcaption,.mv-vid figcaption span,.hero-visual-cap,.id-motifs figcaption,.id-motifs figcaption b,.eut-g4 figcaption,.eut-g4 figcaption b,.type-facts span,.id-facts span,.statline span,.type-year,.type-collab,.fineline,.mv-note,.decide-sub,#case-03 .decide-sub,.sec-meta{font-size:12px}
+  .vg-meta{margin-left:0}
+}
+@media (max-width:600px){
+  .popup-grid{grid-template-columns:1fr}
+}
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -695,13 +788,13 @@ em{font-style:normal}
 <header class="nav" id="nav">
   <div class="nav-inner">
     <a class="brand" href="#top" aria-label="김희섭 — 맨 위로">
-      <b>김희섭</b><span>Kim Heesup · Visual Designer (Brand)</span>
+      <b>김희섭</b>
     </a>
     <nav class="nav-links" aria-label="주요 섹션">
       <a href="#case-01" data-spy><i>01</i>서체</a>
       <a href="#case-02" data-spy><i>02</i>아이덴티티</a>
       <a href="#case-03" data-spy><i>03</i>모션</a>
-      <a href="#case-04" data-spy><i>04</i>배구단</a>
+      <a href="#case-04" data-spy><i>04</i>배구단·팝업</a>
       <a href="#appendix" data-spy>부록</a>
       <a href="#contact" data-spy>연락처</a>
     </nav>
@@ -715,7 +808,7 @@ em{font-style:normal}
   <a href="#case-01">01 서체 <span>오케이체 · 읏맨체</span></a>
   <a href="#case-02">02 아이덴티티 <span>BI·CI 가이드 · 픽토그램 200종</span></a>
   <a href="#case-03">03 모션 <span>핵심가치 ‘다시뛰자’ · Icon System</span></a>
-  <a href="#case-04">04 배구단 <span>배구단 캠페인 · 팝업스토어</span></a>
+  <a href="#case-04">04 배구단·팝업 <span>경기장·유니폼 · 팝업스토어</span></a>
   <a href="#appendix">부록 <span>CHUCA · 동양증권 BI</span></a>
   <a href="#contact">연락처 <span>Contact</span></a>
   <a href="assets/docs/summary-kimheesup-portfolio-tossbank.pdf" target="_blank" rel="noopener">요약 PDF <span>↗</span></a>
@@ -728,11 +821,11 @@ em{font-style:normal}
   <div class="hero-grid">
     <div class="hero-copy">
       <div class="hero-meta">
-        <span class="hero-label">Typography · Identity · Motion · Campaign</span>
-        <span class="hero-role">지원 직무 — 토스뱅크 <b>Visual Designer (Brand)</b></span>
+        <p class="hero-name">김희섭 <span class="hn-en" lang="en">Kim Heesup</span></p>
+        <p class="hero-role"><span class="nb">Visual Designer (Brand)</span> · 토스뱅크 지원</p>
       </div>
-      <h1 class="hero-title">금융 앱의 글자부터<br>브랜드 시스템까지,<br><em>직접 정의합니다.</em></h1>
-      <p class="hero-sub">타이포그래피부터 브랜드 시스템과 모션, 캠페인까지 — 문제를 정의하는 순간부터 최종 형태까지.</p>
+      <h1 class="hero-title">금융 앱의 글자부터<br>브랜드 시스템까지,<br><em>기준을 정의합니다.</em></h1>
+      <p class="hero-sub">서체, 아이덴티티, 모션, 캠페인을 문제 정의부터 최종 형태까지 다룹니다.</p>
       <div class="hero-cta">
         <a class="btn btn--dark" href="assets/docs/summary-kimheesup-portfolio-tossbank.pdf" target="_blank" rel="noopener">요약 PDF <span aria-hidden="true">↗</span></a>
         <a class="btn" href="#contact">연락처 <span aria-hidden="true">→</span></a>
@@ -744,10 +837,10 @@ em{font-style:normal}
         <div class="hero-index">
           <a class="hero-card hero-card--type" href="#case-01" data-tab-target="okey" aria-label="01 서체 — 오케이체 금융 앱 UI 적용 화면, 서체 케이스 보기">
             <span class="hero-card-frame"><img src="assets/img/c03-okey-app-wide.webp" width="516" height="228" loading="eager" decoding="async" alt="오케이체가 적용된 금융 앱 UI 화면 — 상품몰과 계좌 화면, 2024"><span class="hero-zoom" aria-hidden="true"></span></span>
-            <span class="hero-visual-cap"><span class="k">01 · 서체</span> 오케이체 금융 앱 UI · 읏맨체 Red Dot 2022 <span class="hero-arrow" aria-hidden="true">→</span></span>
+            <span class="hero-visual-cap"><span class="k">01 · 서체</span> 오케이체 금융 앱 UI · <span class="nb">읏맨체 Red Dot 2022</span> <span class="hero-arrow" aria-hidden="true">→</span></span>
           </a>
           <a class="hero-card hero-card--id" href="#case-02" aria-label="02 아이덴티티 — 픽토그램 가이드, 아이덴티티 케이스 보기">
-            <span class="hero-card-frame"><img src="assets/img/c04-picto-sheet.webp" width="840" height="525" loading="eager" decoding="async" alt="OK금융그룹 픽토그램 ‘두께조절’ 시트 — 오렌지 강조 아이콘 2종과 회색 화살표 아이콘 4종"><span class="hero-zoom" aria-hidden="true"></span></span>
+            <span class="hero-card-frame"><img src="assets/img/c04-picto-sheet.webp" width="840" height="525" loading="eager" decoding="async" alt="OK금융그룹 픽토그램 ‘두께 조절’ 시트 — 오렌지 강조 아이콘 2종과 회색 화살표 아이콘 4종"><span class="hero-zoom" aria-hidden="true"></span></span>
             <span class="hero-visual-cap"><span class="k">02 · 아이덴티티</span> 픽토그램 200종 · 그룹 BI·CI <span class="hero-arrow" aria-hidden="true">→</span></span>
           </a>
           <a class="hero-card hero-card--motion" href="#case-03" aria-label="03 모션 — 핵심가치 다시뛰자 아이콘 시스템과 모션, 모션 케이스 보기">
@@ -768,16 +861,16 @@ em{font-style:normal}
 <section class="case case--light" id="case-01" data-gallery="g01" aria-labelledby="t01">
   <div class="wrap">
     <header class="sec-head">
-      <div class="sec-kicker"><span class="sec-no">01</span><span class="sec-tag">Typography · Type Direction</span><span class="sec-meta">OK금융그룹 · 2023.10 ~ 2024 · 2021.06 ~ 2022.05</span></div>
+      <div class="sec-kicker"><span class="sec-no">01</span><span class="sec-tag">Typography · Type Direction</span><span class="sec-meta">오케이체 2023.10–2024 · 읏맨체 2021.06–2022.05</span></div>
       <h2 class="display" id="t01">브랜드의 목소리를<br>글자에 담다.</h2>
-      <p class="lead">금융 앱의 글자 ‘오케이체’와 캐릭터의 세 가지 목소리 ‘읏맨체’. 두 서체를 각각 다른 기준으로 만들었습니다.</p>
-      <p class="roleline"><span class="rl-k">Role / Collaboration</span><span class="rl-v">기획·디렉션 김희섭 / 글자 제작 오케이체 — 디자인210 · 읏맨체 — 엉뚱상상(윤디자인그룹)</span></p>
+      <p class="lead">두 서체의 기준을 각각 다르게 세웠습니다.</p>
+      <p class="roleline"><span class="rl-k">Role · Collaboration</span><span class="rl-v">기획·디렉션 김희섭 · 글자 제작 디자인210(오케이체), 엉뚱상상(윤디자인그룹, 읏맨체)</span></p>
     </header>
 
-    <div class="type-facts rv" aria-label="검증된 사실">
+    <div class="type-facts rv" aria-label="주요 사실">
       <div><b>2024</b><span>금융 앱 UI 적용</span><em>오케이체 · 글자 제작 디자인210</em></div>
-      <div><b>Red Dot 2022</b><span>본상 수상</span><em>읏맨체 · 글자 제작 엉뚱상상(윤디자인그룹)</em></div>
-      <div><b>3종 패밀리</b><span>읏찬체 · 읏궁체 · 읏뚱체</span><em>기획·디렉션 김희섭 / 글자 제작 엉뚱상상</em></div>
+      <div><b>Red Dot 2022</b><span>본상 수상 · 읏맨체</span><em>읏맨체 · 글자 제작 엉뚱상상(윤디자인그룹)</em></div>
+      <div><b>3종 패밀리</b><span>읏찬체 · 읏궁체 · 읏뚱체</span><em>기획·디렉션 김희섭 · 글자 제작 엉뚱상상</em></div>
     </div>
 
     <div class="type-tabs rv" role="tablist" aria-label="서체 사례 선택">
@@ -794,7 +887,7 @@ em{font-style:normal}
           <p class="type-sub">라운드 마감과 고딕 기본형의 균형</p>
         </div>
         <div class="type-meta-r">
-          <p class="type-year">2023.10 ~ 2024 · 금융 앱 UI 적용</p>
+          <p class="type-year">오케이체 2023.10–2024 · 금융 앱 UI 적용</p>
           <p class="type-collab">글자 제작 디자인210</p>
         </div>
       </header>
@@ -802,16 +895,16 @@ em{font-style:normal}
       <div class="grid12 okey-visual rv">
         <div class="okey-media">
           <figure class="okey-spec shot">
-            <button class="shot-btn" type="button" aria-label="오케이체 스페시멘 확대 보기" data-cap="오케이체 스페시멘 — 더 쓰기 쉽고 더 읽기 쉬운 오케이체 · 가나다라마바사아자차카타파하 · OK금융그룹 서체 소개 자료">
-              <span class="shot-frame shot-frame--contain" style="--ar:1600/924"><img src="assets/img/c03-okey-specimen.webp" width="1600" height="924" loading="eager" decoding="async" alt="오케이체 스페시멘 — 더 쓰기 쉽고 더 읽기 쉬운 오케이체, 가나다라마바사아자차카타파하와 Aa–Ll"><span class="zoom-badge" aria-hidden="true"></span></span>
+            <button class="shot-btn" type="button" aria-label="오케이체 견본 확대 보기" data-cap="오케이체 견본 — 더 쓰기 쉽고 더 읽기 쉬운 오케이체 · 가나다라마바사아자차카타파하 · OK금융그룹 서체 소개 자료">
+              <span class="shot-frame shot-frame--contain" style="--ar:1600/924"><img src="assets/img/c03-okey-specimen.webp" width="1600" height="924" loading="eager" decoding="async" alt="오케이체 견본 — 더 쓰기 쉽고 더 읽기 쉬운 오케이체, 가나다라마바사아자차카타파하와 Aa–Ll"><span class="zoom-badge" aria-hidden="true"></span></span>
             </button>
-            <figcaption><b>오케이체 스페시멘</b><span>라운드 마감과 고딕 기본형의 균형</span></figcaption>
+            <figcaption><b>오케이체 견본</b><span>라운드 마감과 고딕 기본형의 균형</span></figcaption>
           </figure>
           <figure class="okey-evidence shot">
-            <button class="shot-btn" type="button" aria-label="오케이체 글자 비교와 적용 예시 확대 보기" data-cap="아프로체 → 오케이체 — 글자 비교와 적용 예시 / 정원형태의 ‘ㅇ’ · ‘ㅇ’ 위치에 따른 비율 변화 · 둥근 모서리 / 보이스피싱 피해예방 안내 매뉴얼 적용 예시 · OK금융그룹 서체 소개 자료">
-              <span class="shot-frame shot-frame--contain" style="--ar:1600/1117"><img src="assets/img/c03-okey-compare.webp" width="1600" height="1117" loading="lazy" decoding="async" alt="아프로체와 오케이체 글자 비교 — 정원형태의 ㅇ, ㅇ 위치에 따른 비율 변화, 둥근 모서리와 각 서체의 적용 예시"><span class="zoom-badge" aria-hidden="true"></span></span>
+            <button class="shot-btn" type="button" aria-label="오케이체 글자 비교와 적용 예시 확대 보기" data-cap="이전 서체 아프로체와 비교 — 정원 형태의 ‘ㅇ’ · ‘ㅇ’ 위치에 따른 비율 변화 · 둥근 모서리 · 보이스피싱 피해예방 안내 매뉴얼 적용 예시 · OK금융그룹 서체 소개 자료">
+              <span class="shot-frame shot-frame--contain" style="--ar:1600/1117"><img src="assets/img/c03-okey-compare.webp" width="1600" height="1117" loading="lazy" decoding="async" alt="아프로체와 오케이체 글자 비교 — 정원 형태의 ㅇ, ㅇ 위치에 따른 비율 변화, 둥근 모서리와 각 서체의 적용 예시"><span class="zoom-badge" aria-hidden="true"></span></span>
             </button>
-            <figcaption><b>글자 비교 · 적용 전후 — 아프로체 → 오케이체</b><span>정원형태의 ‘ㅇ’ · ‘ㅇ’ 위치에 따른 비율 변화 · 둥근 모서리</span></figcaption>
+            <figcaption><b>이전 서체 아프로체와 비교</b><span>정원 형태의 ‘ㅇ’ · ‘ㅇ’ 위치에 따른 비율 변화 · 둥근 모서리</span></figcaption>
           </figure>
         </div>
         <div class="okey-text">
@@ -820,14 +913,14 @@ em{font-style:normal}
             <p>금융 앱 한 화면에 긴 숫자, 짧은 라벨, 안내 문장이 함께 놓인다.</p>
           </div>
           <div class="pt">
-            <span class="k">결정</span>
+            <span class="k">판단</span>
             <p>골격은 고딕 기본형으로, 획 끝과 모서리에만 라운드 마감을 적용했다.</p>
           </div>
           <figure class="okey-weights shot">
-            <button class="shot-btn" type="button" aria-label="오케이체 굵기 체계 확대 보기" data-cap="오케이체 굵기 체계 — BOLD 430pt · Medium 90pt · Light 20pt / OK금융그룹 서체 소개 자료">
-              <span class="shot-frame shot-frame--contain" style="--ar:1300/650"><img src="assets/img/c03-okey-weights.webp" width="1300" height="650" loading="lazy" decoding="async" alt="오케이체 굵기 체계 — BOLD 430pt, Medium 90pt, Light 20pt"><span class="zoom-badge" aria-hidden="true"></span></span>
+            <button class="shot-btn" type="button" aria-label="오케이체 굵기 체계 확대 보기" data-cap="오케이체 굵기 체계 — Bold 430pt · Medium 90pt · Light 20pt · OK금융그룹 서체 소개 자료">
+              <span class="shot-frame shot-frame--contain" style="--ar:1300/650"><img src="assets/img/c03-okey-weights.webp" width="1300" height="650" loading="lazy" decoding="async" alt="오케이체 굵기 체계 — Bold 430pt, Medium 90pt, Light 20pt"><span class="zoom-badge" aria-hidden="true"></span></span>
             </button>
-            <figcaption><b>굵기 체계</b><span>BOLD 430pt · Medium 90pt · Light 20pt</span></figcaption>
+            <figcaption><b>굵기 체계</b><span>Bold 430pt · Medium 90pt · Light 20pt</span></figcaption>
           </figure>
         </div>
       </div>
@@ -840,7 +933,7 @@ em{font-style:normal}
         <div>
           <span class="type-tag">캐릭터 서체 — 읏맨의 세 가지 목소리</span>
           <h3 class="h2b">읏맨체</h3>
-          <p class="type-sub">하나의 캐릭터, 세 가지 목소리 · 2021.06 ~ 2022.05</p>
+          <p class="type-sub">하나의 캐릭터, 세 가지 목소리 · 2021.06–2022.05</p>
         </div>
         <div class="type-head-r">
           <div class="type-badges">
@@ -881,8 +974,8 @@ em{font-style:normal}
             <p>캐릭터의 말투는 굵기 위계로는 담을 수 없다.</p>
           </div>
           <div class="pt">
-            <span class="k">결정</span>
-            <p>굵기가 아니라 말투로 나눴다 — 힘차게 · 진지하게 · 귀엽게, 세 목소리.</p>
+            <span class="k">판단</span>
+            <p>굵기 대신 힘차게, 진지하게, 귀엽게 세 말투로 나눴다.</p>
           </div>
           <div class="pt">
             <span class="k">결과</span>
@@ -920,13 +1013,13 @@ em{font-style:normal}
 <section class="case case--gray" id="case-02" data-gallery="g02" aria-labelledby="t02">
   <div class="wrap">
     <header class="sec-head">
-      <div class="sec-kicker"><span class="sec-no">02</span><span class="sec-tag">Identity System · Governance</span><span class="sec-meta">OK금융그룹 · 2015.06 ~ 2017.05</span></div>
+      <div class="sec-kicker"><span class="sec-no">02</span><span class="sec-tag">Identity System · Governance</span><span class="sec-meta">OK금융그룹 · 2015.06–2017.05</span></div>
       <h2 class="display" id="t02">하나의 언어로<br>연결하다.</h2>
-      <p class="lead">OK금융그룹 BI·CI 가이드 — 그룹 CI 리뉴얼과 컬러·사이니지 가이드, 전 계열사 제작물 검수를 거쳐 시각 언어의 기준을 문서로 남겼습니다.</p>
-      <p class="roleline"><span class="rl-k">Role / Collaboration</span><span class="rl-v">가이드·매뉴얼 제작 및 검수 · 픽토그램 제작 외주 협업</span></p>
+      <p class="lead">그룹 CI를 리뉴얼하고 컬러·사이니지 가이드를 만들어, 시각 언어의 기준을 문서로 남겼습니다.</p>
+      <p class="roleline"><span class="rl-k">Role · Collaboration</span><span class="rl-v">가이드·매뉴얼 제작 및 검수 · 픽토그램 제작 외주 협업</span></p>
     </header>
 
-    <div class="id-facts rv" aria-label="검증된 사실">
+    <div class="id-facts rv" aria-label="주요 사실">
       <div><b>200종</b><span>전용 픽토그램 시스템</span></div>
       <div><b>그룹 공통</b><span>BI·CI 거버넌스·가이드</span></div>
       <div><b>전 접점</b><span>디지털 · 오프라인 · 사인 일관 적용</span></div>
@@ -938,12 +1031,12 @@ em{font-style:normal}
         <p>계열사와 제작사가 쓰는 컬러·그래픽·서식·사이니지가 각기 달라지면 고객이 보는 브랜드는 하나가 아니다. 그룹의 그래픽 포인트에 맞는 아이콘 체계도 필요했다.</p>
       </div>
       <div class="pt">
-        <span class="k">거버넌스</span>
-        <p>2015.06부터 그룹 CI 리뉴얼, 컬러 가이드, 사이니지 가이드, 서식류 매뉴얼을 만들고 전 계열사 제작물을 검수했다. 기준이 문서로 남아야 계열사와 제작사가 같은 언어로 움직인다.</p>
+        <span class="k">판단</span>
+        <p>2015.06부터 그룹 CI 리뉴얼, 컬러 가이드, 사이니지 가이드, 서식류 매뉴얼을 만들고 전 계열사 제작물을 검수했다. 계열사와 제작사가 같은 기준을 적용할 수 있도록 문서화했다.</p>
       </div>
       <div class="pt">
-        <span class="k">통일 규칙</span>
-        <p>‘콜럼버스의 달걀’ 모티프 4원칙(둥근 형태 A·B·C, 커브 라인, 사람 형태)을 세우고, 그 규칙을 픽토그램 200종의 공통 언어로 옮겼다.</p>
+        <span class="k">결과</span>
+        <p>‘콜럼버스의 달걀’ 모티프에서 커브 라인, 둥근 형태, 사람 형태의 규칙을 뽑아 픽토그램 200종의 공통 언어로 옮겼다.</p>
       </div>
     </div>
 
@@ -955,19 +1048,19 @@ em{font-style:normal}
         <figcaption><b>CI 리뉴얼 및 가이드 · 서식류 매뉴얼</b><span>2015.06 ~ · 구축 총괄</span></figcaption>
       </figure>
       <figure class="col6 picto24 shot">
-        <button class="shot-btn" type="button" aria-label="OK금융그룹 픽토그램 200종 중 대표 32종 그리드 확대 보기" data-cap="픽토그램 200종 중 대표 32종 — 두께조절 아이콘 시스템 · OK금융그룹 · 1차 2016.06–10 · 2차 2017.03–05">
+        <button class="shot-btn" type="button" aria-label="OK금융그룹 픽토그램 200종 중 대표 32종 그리드 확대 보기" data-cap="픽토그램 200종 중 대표 32종 — 두께 조절 아이콘 시스템 · OK금융그룹 · 1차 2016.06–10 · 2차 2017.03–05">
           <span class="shot-frame shot-frame--contain" style="--ar:1574/815"><img src="assets/img/c04-picto-24.webp" width="1574" height="815" loading="lazy" decoding="async" alt="OK금융그룹 픽토그램 200종 중 대표 32종 — 회색 원형 아이콘 8×4 그리드"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
-        <figcaption><b>픽토그램 200종 중 대표 32종 발췌</b><span>두께조절 아이콘 · 1차 2016.06–10 · 2차 2017.03–05 · 전 계열사 시각 언어 기준</span></figcaption>
+        <figcaption><b>픽토그램 200종 중 대표 32종 발췌</b><span>두께 조절 아이콘 · 1차 2016.06–10 · 2차 2017.03–05 · 전 계열사 <span class="nb">시각 언어</span> 기준</span></figcaption>
       </figure>
     </div>
 
     <div class="id-motifs rv" aria-label="픽토그램 통일 규칙 — 제작 과정 5컷">
       <figure class="shot">
-        <button class="shot-btn" type="button" aria-label="픽토그램 통일 규칙 — 모티프·달걀 확대 보기" data-cap="픽토그램 통일 규칙 — 모티프·달걀 · 제작 과정 1/5">
+        <button class="shot-btn" type="button" aria-label="픽토그램 통일 규칙 — 모티프 · 달걀 확대 보기" data-cap="픽토그램 통일 규칙 — 모티프 · 달걀 · 제작 과정 1/5">
           <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c02-motif-egg.webp" width="640" height="480" loading="lazy" decoding="async" alt="픽토그램 통일 규칙 — 달걀 모티프"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
-        <figcaption><b>모티프·달걀</b></figcaption>
+        <figcaption><b>모티프 · 달걀</b></figcaption>
       </figure>
       <figure class="shot">
         <button class="shot-btn" type="button" aria-label="픽토그램 통일 규칙 — 커브 라인 확대 보기" data-cap="픽토그램 통일 규칙 — 커브 라인 · 제작 과정 2/5">
@@ -1004,19 +1097,19 @@ em{font-style:normal}
     <header class="sec-head">
       <div class="sec-kicker"><span class="sec-no">03</span><span class="sec-tag">Motion · Icon System</span><span class="sec-meta">OK금융그룹 · 2024.01 ~</span></div>
       <h2 class="display" id="t03">가치에 형태를,<br>형태에 움직임을.</h2>
-      <p class="lead">포스터 한 장의 요청을 네 가지 가치의 아이콘 시스템과 모션으로 바꾼 판단.</p>
-      <p class="roleline"><span class="rl-k">Role / Collaboration</span><span class="rl-v">기획·아이콘·AI 3D·모션 직접 제작 · 조직문화팀 협업</span></p>
+      <p class="lead">포스터 한 장의 요청을 네 가지 가치의 아이콘 시스템과 모션으로 바꿨습니다.</p>
+      <p class="roleline"><span class="rl-k">Role · Collaboration</span><span class="rl-v">기획·아이콘·AI 3D·모션 직접 제작 · 조직문화팀 협업</span></p>
     </header>
 
     <div class="decide rv" role="group" aria-label="요청에서 판단으로">
       <div class="decide-cell">
-        <span class="decide-k">요청 · Request</span>
-        <p class="decide-big">포스터 <span class="nb">1장</span></p>
+        <span class="decide-k">요청</span>
+        <p class="decide-big"><span class="nb">포스터 1장</span></p>
         <p class="decide-sub">핵심가치 네 가지를 알리는 사내 포스터</p>
       </div>
       <div class="decide-arrow" aria-hidden="true"><span>→</span></div>
       <div class="decide-cell">
-        <span class="decide-k">판단 · Decision</span>
+        <span class="decide-k">판단</span>
         <p class="decide-big">4가지 가치 × <span class="nb">아이콘 시스템</span></p>
         <ul class="decide-list">
           <li><b>다른 시도</b><em><i class="sw sw1" aria-hidden="true"></i>육면체 — 차원이 다른 시도</em></li>
@@ -1043,14 +1136,14 @@ em{font-style:normal}
             <button type="button" class="mv-btn mv-fs" id="mvFs" aria-label="전체화면"><svg class="mv-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9.5V5h4.5M19 9.5V5h-4.5M5 14.5V19h4.5M19 14.5V19h-4.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
           </div>
         </div>
-        <figcaption><b>71초 스크린세이버 전체본 (다른 시도 3D 큐브 구간 포함)</b><span>네 가지 가치 → ‘OK Again’ 엔드카드 · 아래 재생 바로 구간 이동</span></figcaption>
+        <figcaption><b>71초 스크린세이버 전체본</b><span>네 가지 가치 → ‘OK Again’ 엔드카드 · 아래 재생 바로 구간 이동</span></figcaption>
       </figure>
       <div class="col4 mv-side">
         <div class="result">
           <span class="k">결과</span>
-          <p>포스터 1장의 요청이 아이콘 4종 · AI 활용 3D 그래픽 포스터 · 71초 스크린세이버(네 가지 가치 + OK Again)로 확장되어 사내에 배포됐다.</p>
+          <p>아이콘 4종, AI를 활용한 3D 그래픽 포스터, 71초 스크린세이버로 확장해 사내에 배포했다.</p>
         </div>
-        <p class="mv-note">사내용 캠페인 — 외부 성과 수치는 두지 않았다. 71초 스크린세이버 전체본은 다른 시도(3D 큐브) 구간부터 네 가지 가치와 ‘OK Again’ 엔드카드까지 담고 있다.</p>
+        <p class="mv-note">사내 구성원을 위한 캠페인. 외부 성과 수치는 두지 않았다.</p>
       </div>
     </div>
   </div>
@@ -1063,125 +1156,134 @@ em{font-style:normal}
     <header class="sec-head">
       <div class="sec-kicker"><span class="sec-no">04</span><span class="sec-tag">Campaign · Space · Sports</span><span class="sec-meta">OK금융그룹 · OK저축은행 · 2025.07 ~</span></div>
       <h2 class="display" id="t04">브랜드가 경험이<br>되는 순간.</h2>
-      <p class="lead">부산으로 연고지를 옮긴 읏맨 배구단의 연고지 이전 캠페인 — 유니폼·경기장·팝업스토어를 하나의 비주얼로 묶어 총괄 디렉션했습니다.</p>
-      <p class="roleline"><span class="rl-k">Role / Collaboration</span><span class="rl-v">총괄 디렉션 · 유니폼·경기장·굿즈 50여 종 직접 제작 · 부산 팝업 일부 실행 외주 협업</span></p>
+      <p class="lead">부산으로 연고지를 옮긴 읏맨 배구단의 유니폼, 경기장, 팝업스토어를 하나의 비주얼로 묶었습니다.</p>
+      <p class="roleline"><span class="rl-k">Role · Collaboration</span><span class="rl-v">총괄 디렉션 · 유니폼·경기장 직접 디자인 · 성수 굿즈 50여 종 자체 제작 · 부산 팝업 일부 실행 외주 협업</span></p>
     </header>
 
     <div class="statline rv" aria-label="검증된 최종 수치">
+      <div><b>3,334명</b><span>2025-26 시즌 평균 관중 · <span class="nb">V리그 남녀부 1위</span></span><small>전 시즌 1,522명 대비 +119% · <span class="nb">3,000명+</span> 유일 · 스타뉴스 2026.03.16</small></div>
       <div><b>4,270명</b><span>개막 홈 경기 매진</span></div>
-      <div><b>3,334명</b><span>2025-26 시즌 평균 관중 · V리그 남녀부 1위<small>V리그 남녀부 유일 평균 3,000명+ · 스타뉴스 2026.03.16</small></span></div>
-      <div><b>+119%</b><span>전 시즌 1,522명 → 3,334명</span></div>
-      <div><b>6경기</b><span>주말 홈 전 경기 매진 · 시즌 전체 7회 매진</span></div>
-      <div><b>2,351명</b><span>출정식<small>스타뉴스 2025.09.23</small></span></div>
-      <div><b>4,302명</b><span>우리카드전 최다 · V리그 2025-26 공로상</span></div>
+      <div><b>7회</b><span>시즌 전체 매진</span><small>주말 홈 6경기 전 경기 매진</small></div>
+      <div><b>2,351명</b><span>출정식</span><small>스타뉴스 2025.09.23</small></div>
     </div>
-    <p class="fineline">구단·프런트의 성과이며, 디자인 단독 성과로 보지 않습니다.</p>
+    <p class="fineline">관중 기록은 구단·프런트의 성과이며, 디자인 단독 성과로 보지 않는다.</p>
 
     <div class="grid12 story2">
       <div class="col6">
         <span class="k">문제</span>
-        <h3 class="h3">부산 시민에게 읏맨은 아직 ‘우리 팀’이 아니었다.</h3>
+        <h3 class="h3">새로운 연고지에서 구단의 첫인상을 만들어야 했다.</h3>
         <p>안산에서 부산으로 연고지를 옮긴 구단의 첫인상을 일관되게 만들어야 했다. 출정식, 경기장 내외부, 유니폼, 팝업스토어가 서로 다른 말을 하면 기억되지 않는다.</p>
       </div>
       <div class="col6">
-        <span class="k">판단 · 총괄 디렉션</span>
-        <h3 class="h3">접점을 하나의 비주얼로 묶는다.</h3>
+        <span class="k">판단</span>
+        <h3 class="h3">주요 접점을 하나의 시각 언어로 연결했다.</h3>
         <p>유니폼과 경기장을 직접 디자인하고, 출정식·경기장 세팅·팝업스토어의 비주얼을 같은 톤과 형태로 연계했다. 성수 ‘읏수저놀이터’의 공간·그래픽·굿즈 50여 종은 자체 제작했고, 부산 ‘부산 OK 읏맨 팝업스토어’는 일부 실행을 외주와 협업했다.</p>
       </div>
     </div>
 
-    <!-- 경기장 풀폭 -->
-    <figure class="shot volley-hero">
-      <button class="shot-btn" type="button" aria-label="부산 홈 경기장 풀폭 확대 보기" data-cap="부산 홈 경기장 — 선수단과 관중 · 경기장 내외부 디자인 총괄 · 2025.07 ~">
-        <span class="shot-frame" style="--ar:2688/1428"><img src="assets/img/hero-volley-cut.webp" width="2688" height="1428" loading="lazy" decoding="async" alt="부산 홈 경기장 — 폭죽 연기와 관중 응원을 배경으로 선수 3인이 선 전경"><span class="zoom-badge" aria-hidden="true"></span></span>
-      </button>
-      <figcaption><b>부산 홈 경기장</b><span>선수단과 관중 · 경기장 내외부 디자인 총괄 · 2025.07 ~</span></figcaption>
-    </figure>
+    <!-- 그룹 01 — 경기장과 유니폼 -->
+    <div class="vol-group">
+      <header class="vg-head">
+        <h3 class="vg-title">경기장과 유니폼</h3>
+        <p class="vg-meta">부산 · 2025.07–</p>
+      </header>
 
-    <div class="grid12 bento">
-      <div class="b-left">
-      <figure class="shot">
-        <button class="shot-btn" type="button" aria-label="부산 홈 경기장 전경 확대 보기" data-cap="부산 홈 경기장 — 경기장 내외부 디자인 총괄 · 2025.07 ~">
-          <span class="shot-frame" style="--ar:1600/847"><img src="assets/img/c04-volley-a.webp" width="1600" height="847" loading="lazy" decoding="async" alt="부산 홈 경기장 내부 전경 — 정면에서 본 코트와 관중석"><span class="zoom-badge" aria-hidden="true"></span></span>
+      <!-- 경기장 풀폭 (합성 컷) -->
+      <figure class="shot volley-hero">
+        <button class="shot-btn" type="button" aria-label="부산 홈 경기장 전경과 선수단 합성 컷 확대 보기" data-cap="부산 홈 경기장 전경 · 선수단 합성 — 선수단과 관중 · 경기장 내외부 디자인 총괄 · 2025.07 ~">
+          <span class="shot-frame" style="--ar:2688/1428"><img src="assets/img/hero-volley-cut.webp" width="2688" height="1428" loading="lazy" decoding="async" alt="부산 홈 경기장 전경 — 폭죽 연기와 관중 응원을 배경으로 합성한 선수 3인"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
-        <figcaption><b>부산 홈 경기장 — 경기장 내외부</b><span>관중과 응원 · 경기장 내외부 디자인 총괄 · 2025.07 ~</span></figcaption>
+        <figcaption><b>부산 홈 경기장 전경 · 선수단 합성</b><span>선수단과 관중 · 경기장 내외부 디자인 총괄 · 2025.07 ~</span></figcaption>
       </figure>
-      <figure class="shot">
-        <button class="shot-btn" type="button" aria-label="경기장 외관과 대형 배너 확대 보기" data-cap="경기장 외관 · 대형 배너 — 직접 디자인">
-          <span class="shot-frame" style="--ar:1600/965"><img src="assets/img/c04-volley-c.webp" width="1600" height="965" loading="lazy" decoding="async" alt="경기장 외관 — 읏맨 로고와 선수 대형 배너, 입장 관중 줄"><span class="zoom-badge" aria-hidden="true"></span></span>
-        </button>
-        <figcaption><b>경기장 외관 · 대형 배너</b><span>직접 디자인</span></figcaption>
-      </figure>
+
+      <div class="grid12 bento">
+        <div class="b-left">
+        <figure class="shot">
+          <button class="shot-btn" type="button" aria-label="경기장 내부 응원존 확대 보기" data-cap="경기장 내부 · 응원존 — 관중과 응원 · 경기장 내외부 디자인 총괄 · 2025.07 ~">
+            <span class="shot-frame" style="--ar:1600/847"><img src="assets/img/c04-volley-a.webp" width="1600" height="847" loading="lazy" decoding="async" alt="부산 홈 경기장 내부 — 정면에서 본 대칭 구조의 코트와 관중석"><span class="zoom-badge" aria-hidden="true"></span></span>
+          </button>
+          <figcaption><b>경기장 내부 · 응원존</b><span>관중과 응원 · 경기장 내외부 디자인 총괄 · 2025.07 ~</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <button class="shot-btn" type="button" aria-label="경기장 외관과 대형 배너 확대 보기" data-cap="경기장 외관 · 대형 배너 — 직접 디자인">
+            <span class="shot-frame" style="--ar:1600/965"><img src="assets/img/c04-volley-c.webp" width="1600" height="965" loading="lazy" decoding="async" alt="경기장 외관 — 읏맨 로고와 선수 대형 배너, 입장 관중 줄"><span class="zoom-badge" aria-hidden="true"></span></span>
+          </button>
+          <figcaption><b>경기장 외관 · 대형 배너</b><span>직접 디자인</span></figcaption>
+        </figure>
+        </div>
+        <div class="b-side">
+          <figure class="shot volley-players">
+            <button class="shot-btn" type="button" aria-label="선수단 유니폼 착용 컷 확대 보기" data-cap="선수단 유니폼 — 하늘·주황·브라운 유니폼 직접 디자인 · 2025.07 ~">
+              <span class="shot-frame" style="--ar:1365/1638"><img src="assets/img/c04-volley-players.webp" width="1365" height="1638" loading="lazy" decoding="async" alt="광안대교를 배경으로 하늘·주황·브라운 유니폼을 입고 선 선수 3인"><span class="zoom-badge" aria-hidden="true"></span></span>
+            </button>
+            <figcaption><b>선수단 유니폼</b><span>하늘·주황·브라운 유니폼 직접 디자인 · 2025.07 ~</span></figcaption>
+          </figure>
+          <figure class="shot goods-doll">
+            <button class="shot-btn" type="button" aria-label="읏맨 유니폼 인형 굿즈 클로즈업 확대 보기" data-cap="배구단 굿즈 — BUSAN 유니폼 읏맨 인형 클로즈업 · 하늘·주황 유니폼">
+              <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c04-goods-doll.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="BUSAN 하늘·주황 유니폼을 입은 읏맨 인형 굿즈가 진열된 클로즈업"><span class="zoom-badge" aria-hidden="true"></span></span>
+            </button>
+            <figcaption><b>유니폼 인형 굿즈</b><span>BUSAN 하늘·주황 유니폼 인형 클로즈업</span></figcaption>
+          </figure>
+        </div>
       </div>
-      <div class="b-side">
-        <figure class="shot volley-players">
-          <button class="shot-btn" type="button" aria-label="선수단 유니폼 착용 컷 확대 보기" data-cap="선수단 유니폼 — 하늘·주황·브라운 유니폼 직접 디자인 · 2025.07 ~">
-            <span class="shot-frame" style="--ar:1365/1638"><img src="assets/img/c04-volley-players.webp" width="1365" height="1638" loading="lazy" decoding="async" alt="광안대교를 배경으로 하늘·주황·브라운 유니폼을 입고 선 선수 3인"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>선수단 유니폼</b><span>하늘·주황·브라운 유니폼 직접 디자인 · 2025.07 ~</span></figcaption>
-        </figure>
-        <figure class="shot goods-doll">
-          <button class="shot-btn" type="button" aria-label="읏맨 유니폼 인형 굿즈 클로즈업 확대 보기" data-cap="배구단 굿즈 — BUSAN 유니폼 읏맨 인형 클로즈업 · 하늘·주황 유니폼">
-            <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c04-goods-doll.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="BUSAN 하늘·주황 유니폼을 입은 읏맨 인형 굿즈가 진열된 클로즈업"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>유니폼 인형 굿즈</b><span>BUSAN 하늘·주황 유니폼 인형 클로즈업</span></figcaption>
-        </figure>
-      </div>
-      <div class="grid12 b-row">
-        <figure class="r2 shot">
-          <button class="shot-btn" type="button" aria-label="성수 읏수저놀이터 굿즈 진열대 1 확대 보기" data-cap="성수 ‘읏수저놀이터’ — 굿즈 진열 · OK SPOON 키링 · 봉제 키링 · 우산 · 머그 · 성 벽화 · 2025.07.18–27 · 공간·그래픽·굿즈 50여 종 자체 제작">
-            <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c04-popup-seongsu-1.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="성수 읏수저놀이터 내부 진열대 — OK SPOON 키링, 봉제 키링, 우산, 머그, 성 벽화"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>성수 ‘읏수저놀이터’ — 굿즈 진열</b><span>OK SPOON 키링 · 봉제 키링 · 우산 · 머그 · 성 벽화</span></figcaption>
-        </figure>
-        <figure class="r2 shot">
-          <button class="shot-btn" type="button" aria-label="성수 읏수저놀이터 굿즈 진열대 2 확대 보기" data-cap="성수 ‘읏수저놀이터’ — 굿즈 진열 · 피규어 · 부채 · 파자마 · 인형 · 스티커 · 2025.07.18–27 · 공간·그래픽·굿즈 50여 종 자체 제작">
-            <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c04-popup-seongsu-2.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="성수 읏수저놀이터 내부 진열대 — 피규어, 부채, 파자마, 인형, 스티커"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>성수 ‘읏수저놀이터’ — 굿즈 진열</b><span>피규어 · 부채 · 파자마 · 인형 · 스티커</span></figcaption>
-        </figure>
-        <figure class="r2 shot">
-          <button class="shot-btn" type="button" aria-label="부산 OK 읏맨 팝업스토어 전경 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 전경 · 부산 롯데백화점 · 2025.10.17–30 · 일부 실행 외주 협업">
+    </div>
+
+    <!-- 그룹 02 — 부산 OK 읏맨 팝업스토어 -->
+    <div class="vol-group">
+      <header class="vg-head">
+        <h3 class="vg-title">부산 OK 읏맨 팝업스토어</h3>
+        <p class="vg-meta">부산 롯데백화점 · 2025.10.17–30 · 일부 실행 외주 협업</p>
+      </header>
+      <div class="popup-grid">
+        <figure class="shot">
+          <button class="shot-btn" type="button" aria-label="부산 OK 읏맨 팝업스토어 전경 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 전경 · 2025.10.17–30 · 일부 실행 외주 협업">
             <span class="shot-frame" style="--ar:1600/1067"><img src="assets/img/c04-popup-busan-1.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="부산 롯데백화점 OK 읏맨 팝업스토어 전경 — 코트 그래픽과 유니폼·인형 진열"><span class="zoom-badge" aria-hidden="true"></span></span>
           </button>
-          <figcaption><b>부산 팝업 — 전경</b><span>부산 롯데백화점 · 2025.10.17–30</span></figcaption>
+          <figcaption><b>부산 팝업 — 전경</b><span>코트 그래픽과 유니폼 · 인형 진열</span></figcaption>
         </figure>
-        <figure class="r2 shot">
-          <button class="shot-btn" type="button" aria-label="부산 팝업 키재기 월과 캐릭터 벽화 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 키재기 월 · 캐릭터 벽화 · 부산 롯데백화점 · 2025.10.17–30 · 일부 실행 외주 협업">
+        <figure class="shot">
+          <button class="shot-btn" type="button" aria-label="부산 팝업 키재기 월과 캐릭터 벽화 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 키재기 월 · 캐릭터 벽화 · 2025.10.17–30 · 일부 실행 외주 협업">
             <span class="shot-frame" style="--ar:1600/1067"><img src="assets/img/c04-popup-busan-2.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="부산 팝업 키재기 월과 선수단 캐릭터 벽화 — BUSAN OKMAN VOLLEYBALL CLUB"><span class="zoom-badge" aria-hidden="true"></span></span>
           </button>
-          <figcaption><b>키재기 월 · 캐릭터 벽화</b><span>부산 롯데백화점 · 선수 키재기 월과 응원 벽화</span></figcaption>
+          <figcaption><b>키재기 월 · 캐릭터 벽화</b><span>선수 키재기 월과 응원 벽화</span></figcaption>
         </figure>
-        <figure class="r2 shot">
-          <button class="shot-btn" type="button" aria-label="부산 팝업 스태프 응대 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 스태프 응대 · 굿즈 진열 · 부산 롯데백화점 · 2025.10.17–30 · 일부 실행 외주 협업">
+        <figure class="shot">
+          <button class="shot-btn" type="button" aria-label="부산 팝업 스태프 응대 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 스태프 응대 · 굿즈 진열 · 2025.10.17–30 · 일부 실행 외주 협업">
             <span class="shot-frame" style="--ar:1600/1067"><img src="assets/img/c04-popup-busan-3.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="BUSAN 후디를 입은 스태프가 손님에게 굿즈를 설명하는 모습"><span class="zoom-badge" aria-hidden="true"></span></span>
           </button>
-          <figcaption><b>스태프 응대 · 굿즈</b><span>부산 롯데백화점 · BUSAN 후디 스태프</span></figcaption>
+          <figcaption><b>스태프 응대 · 굿즈</b><span>BUSAN 후디 스태프</span></figcaption>
         </figure>
-        <figure class="r2 shot">
-          <button class="shot-btn" type="button" aria-label="부산 팝업 방문객 키링 구경 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 방문객 키링 구경 · 부산 롯데백화점 · 2025.10.17–30 · 일부 실행 외주 협업">
+        <figure class="shot">
+          <button class="shot-btn" type="button" aria-label="부산 팝업 방문객 키링 구경 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 방문객 키링 구경 · 2025.10.17–30 · 일부 실행 외주 협업">
             <span class="shot-frame" style="--ar:1600/1067"><img src="assets/img/c04-popup-busan-4.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="부산 팝업스토어에서 방문객이 읏맨 키링을 살펴보는 모습"><span class="zoom-badge" aria-hidden="true"></span></span>
           </button>
-          <figcaption><b>방문객 키링 구경</b><span>부산 롯데백화점 · 방문객 키링 굿즈</span></figcaption>
+          <figcaption><b>방문객 키링 구경</b><span>방문객 키링 굿즈</span></figcaption>
         </figure>
       </div>
     </div>
 
-    <div class="grid12 popup-notes">
-      <div class="col6 pn">
-        <span class="k">팝업 01 — 성수</span>
-        <h3>읏수저놀이터</h3>
-        <p class="pn-date">2025.07.18–27 · 성수</p>
-        <p>공간·그래픽·굿즈 50여 종 자체 제작 · 주말 일 1,000명+ / 평일 500명+ <small>(2025.07.24 보도)</small></p>
-      </div>
-      <div class="col6 pn">
-        <span class="k">팝업 02 — 부산</span>
-        <h3>부산 OK 읏맨 팝업스토어</h3>
-        <p class="pn-date">2025.10.17–30 · 부산 롯데백화점</p>
-        <p>일부 실행 외주 협업</p>
+    <!-- 그룹 03 — 성수 ‘읏수저놀이터’ -->
+    <div class="vol-group">
+      <header class="vg-head">
+        <h3 class="vg-title">성수 ‘읏수저놀이터’</h3>
+        <p class="vg-meta">서울 성수 · 2025.07.18–27 · 자체 제작</p>
+      </header>
+      <p class="vg-desc">공간·그래픽·굿즈 50여 종 자체 제작 · 주말 <span class="nb">일 1,000명+</span> · 평일 <span class="nb">500명+</span> <small>(2025.07.24 보도)</small></p>
+      <div class="popup-grid">
+        <figure class="shot">
+          <button class="shot-btn" type="button" aria-label="성수 읏수저놀이터 키링·머그 존 확대 보기" data-cap="성수 ‘읏수저놀이터’ — 키링·머그 존 · OK SPOON 키링 · 봉제 키링 · 우산 · 머그 · 성 벽화 · 2025.07.18–27 · 자체 제작">
+            <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c04-popup-seongsu-1.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="성수 읏수저놀이터 내부 진열대 — OK SPOON 키링, 봉제 키링, 우산, 머그, 성 벽화"><span class="zoom-badge" aria-hidden="true"></span></span>
+          </button>
+          <figcaption><b>성수 ‘읏수저놀이터’ — 키링·머그 존</b><span>OK SPOON 키링 · 봉제 키링 · 우산 · 머그 · 성 벽화</span></figcaption>
+        </figure>
+        <figure class="shot">
+          <button class="shot-btn" type="button" aria-label="성수 읏수저놀이터 피규어·의류 존 확대 보기" data-cap="성수 ‘읏수저놀이터’ — 피규어·의류 존 · 피규어 · 부채 · 파자마 · 인형 · 스티커 · 2025.07.18–27 · 자체 제작">
+            <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c04-popup-seongsu-2.webp" width="1600" height="1200" loading="lazy" decoding="async" alt="성수 읏수저놀이터 내부 진열대 — 피규어, 부채, 파자마, 인형, 스티커"><span class="zoom-badge" aria-hidden="true"></span></span>
+          </button>
+          <figcaption><b>성수 ‘읏수저놀이터’ — 피규어·의류 존</b><span>피규어 · 부채 · 파자마 · 인형 · 스티커</span></figcaption>
+        </figure>
       </div>
     </div>
-
   </div>
 </section>
 
@@ -1197,8 +1299,8 @@ em{font-style:normal}
     <article class="chuca-compact rv" data-gallery="g05" aria-labelledby="tappendix">
       <div class="cc-text">
         <div class="cc-k"><span>CHUCA · AI 워크플로</span><span class="sec-meta">App · 2026</span></div>
-        <h3 id="tappendix">새로운 표현을 실험하다 — 어안 카메라 앱 CHUCA</h3>
-        <p>출시 전 개인 프로젝트. <b>AI 워크플로</b>로 디자인·개발·마케팅 역할을 나눠 병렬 제작하고, 결과물은 픽셀 단위로 다시 검증합니다. <b>다국어 팩</b> 한·일·영 스티커 팩과 스토어 자산을 직접 기획·제작했습니다.</p>
+        <h3 id="tappendix">어안 카메라 앱 CHUCA</h3>
+        <p>출시 전 개인 프로젝트. <b>AI 워크플로</b>로 디자인·개발·마케팅 역할을 나눠 병렬 제작하고, 결과물은 픽셀 단위로 다시 검증한다. 한·일·영 스티커 팩과 스토어 이미지를 기획·제작했다.</p>
         <p class="cc-role"><span>개인 프로젝트</span><b>기획·디렉션·제작</b></p>
       </div>
       <div class="cc-media">
@@ -1212,7 +1314,7 @@ em{font-style:normal}
 
     <div class="oneline rv">
       <p class="ol-left"><span class="ol-k">동양증권 BI</span>2011–2014 · 동양그룹 마케팅본부 · 동양증권 ‘MY t Radar’ · ‘W prestige’ BI 참여</p>
-      <p class="ol-right">금융 도메인 브랜드 아이덴티티 설계</p>
+      <p class="ol-right">금융 도메인 브랜드 아이덴티티</p>
     </div>
   </div>
 </section>
@@ -1221,11 +1323,11 @@ em{font-style:normal}
 <section class="contact" id="contact" aria-labelledby="tcontact">
   <div class="wrap">
     <span class="sec-tag">Contact</span>
-    <h2 class="display" id="tcontact">본질을 정의하는 일부터<br>함께하고 싶습니다.</h2>
+    <h2 class="display" id="tcontact">문제를 정의하는 일부터<br>함께하고 싶습니다.</h2>
     <div class="ct-grid">
       <div class="ct-info">
         <p class="ct-name">김희섭 <span>Kim Heesup</span></p>
-        <p class="ct-role">Visual Designer (Brand) · 지원 직무 — 토스뱅크 Visual Designer (Brand)</p>
+        <p class="ct-role">지원 직무 — 토스뱅크 <span class="nb">Visual Designer (Brand)</span></p>
         <div class="ct-links">
           <a class="c-link" href="mailto:heesup00@gmail.com"><small>Email</small><span>heesup00@gmail.com</span><i aria-hidden="true">→</i></a>
           <a class="c-link" href="tel:+821064172226"><small>Phone</small><span>010-6417-2226</span><i aria-hidden="true">↗</i></a>
