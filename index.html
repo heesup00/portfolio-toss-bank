@@ -451,12 +451,8 @@ em{font-style:normal}
 /* v7 Hero — 4개 영역 인덱스: 01 서체 · 02 아이덴티티 · 03 모션 · 04 배구단 (본문과 src 중복 0) */
 .hero-index{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
 .hero-card{display:flex;flex-direction:column;gap:6px;min-width:0}
-.hero-card-frame{display:block;position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;border:1px solid var(--line);background:#F6F7F9}
-.hero-card-frame img{display:block;width:100%;height:100%;object-fit:contain}
-.hero-card--type .hero-card-frame{background:linear-gradient(#DCDCDC,#F8F8F9)}
-.hero-card--id .hero-card-frame{background:#F6F6F6}
-.hero-card--motion .hero-card-frame{background:#000;border-color:#1F242B}
-.hero-card--volley .hero-card-frame img{object-fit:cover}
+.hero-card-frame{display:block;position:relative;aspect-ratio:16/10;border-radius:8px;overflow:hidden;border:0;background:#DCDCDC}
+.hero-card-frame img{display:block;width:100%;height:100%;object-fit:cover}
 
 /* 01 서체 — 세그먼트 탭 전환 */
 #case-01{padding-top:clamp(40px,4vw,64px);padding-bottom:clamp(56px,5.2vw,84px)}
@@ -840,19 +836,19 @@ em{font-style:normal}
       <div class="hero-plate">
         <div class="hero-index">
           <a class="hero-card hero-card--type" href="#case-01" data-tab-target="okey" aria-label="01 서체 — 오케이체 금융 앱 UI 적용 화면, 서체 케이스 보기">
-            <span class="hero-card-frame"><img src="assets/img/c03-okey-app-wide.webp" width="516" height="228" loading="eager" decoding="async" alt="오케이체가 적용된 금융 앱 UI 화면 — 상품몰과 계좌 화면, 2024"><span class="hero-zoom" aria-hidden="true"></span></span>
+            <span class="hero-card-frame"><img src="assets/img/hero-okey-app.webp" width="1200" height="750" loading="eager" decoding="async" alt="오케이체가 적용된 금융 앱 UI 화면 — 상품몰과 계좌 화면, 2024"><span class="hero-zoom" aria-hidden="true"></span></span>
             <span class="hero-visual-cap"><span class="k">01 · 서체</span> 오케이체 금융 앱 UI · <span class="nb">읏맨체 Red Dot 2022</span> <span class="hero-arrow" aria-hidden="true">→</span></span>
           </a>
           <a class="hero-card hero-card--id" href="#case-02" aria-label="02 아이덴티티 — 픽토그램 가이드, 아이덴티티 케이스 보기">
-            <span class="hero-card-frame"><img src="assets/img/c04-picto-sheet.webp" width="840" height="525" loading="eager" decoding="async" alt="OK금융그룹 픽토그램 ‘두께 조절’ 시트 — 오렌지 강조 아이콘 2종과 회색 화살표 아이콘 4종"><span class="hero-zoom" aria-hidden="true"></span></span>
+            <span class="hero-card-frame"><img src="assets/img/c04-picto-sheet.webp" width="1200" height="750" loading="eager" decoding="async" alt="OK금융그룹 픽토그램 — 오렌지 강조 아이콘 2종(새로고침·검색)과 회색 원형 아이콘 49종 시트"><span class="hero-zoom" aria-hidden="true"></span></span>
             <span class="hero-visual-cap"><span class="k">02 · 아이덴티티</span> 픽토그램 200종 · 그룹 BI·CI <span class="hero-arrow" aria-hidden="true">→</span></span>
           </a>
           <a class="hero-card hero-card--motion" href="#case-03" aria-label="03 모션 — 핵심가치 다시뛰자 아이콘 시스템과 모션, 모션 케이스 보기">
-            <span class="hero-card-frame"><img src="assets/img/c03-motion-okagain.webp" width="1280" height="720" loading="eager" decoding="async" alt="핵심가치 ‘다시뛰자’ OK Again — 네 가지 가치 아이콘과 3D 그래픽"><span class="hero-zoom" aria-hidden="true"></span></span>
+            <span class="hero-card-frame"><img src="assets/img/c03-motion-okagain.webp" width="1200" height="750" loading="eager" decoding="async" alt="핵심가치 ‘다시뛰자’ OK Again — 네 가지 가치 아이콘과 3D 그래픽"><span class="hero-zoom" aria-hidden="true"></span></span>
             <span class="hero-visual-cap"><span class="k">03 · 모션</span> 핵심가치 ‘다시뛰자’ · 71초 모션 <span class="hero-arrow" aria-hidden="true">→</span></span>
           </a>
           <a class="hero-card hero-card--volley" href="#case-04" aria-label="04 배구단 — 부산 읏맨 배구단 캠페인, 배구단 케이스 보기">
-            <span class="hero-card-frame"><img src="assets/img/hero-volley-court.webp" width="1600" height="1000" loading="eager" decoding="async" alt="부산 OK 읏맨 배구단 선수 3인 — 하늘·주황·브라운 유니폼, 실내 코트와 스모크"><span class="hero-zoom" aria-hidden="true"></span></span>
+            <span class="hero-card-frame"><img src="assets/img/hero-volley-composite.webp" width="1200" height="750" loading="eager" decoding="async" alt="부산 OK 읏맨 배구단 선수 3인 — 경기장 전경·폭발 스모크와 합성한 키비주얼, 하늘·주황·브라운 유니폼"><span class="hero-zoom" aria-hidden="true"></span></span>
             <span class="hero-visual-cap"><span class="k">04 · 배구단</span> 부산 읏맨 배구단 캠페인 · 유니폼 <span class="hero-arrow" aria-hidden="true">→</span></span>
           </a>
         </div>
