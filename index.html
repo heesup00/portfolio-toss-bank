@@ -752,6 +752,7 @@ em{font-style:normal}
 .vg-meta{margin-left:auto;font-size:var(--fs-cap);font-weight:600;color:var(--cap);font-variant-numeric:tabular-nums;letter-spacing:-.005em}
 .vg-desc{margin:-6px 0 16px;font-size:15px;line-height:1.6;color:var(--sub)}
 .popup-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+.popup-grid--3{grid-template-columns:repeat(3,minmax(0,1fr))}
 .popup-grid>*{grid-column:auto!important}
 /* 팝업 캡션 2줄 통일 — 제목 1줄 + 설명 다음 줄 (기본 .shot figcaption flex 인라인 배치 덮어씀) */
 .popup-grid .shot figcaption{display:block}
@@ -774,9 +775,10 @@ em{font-style:normal}
   .type-facts b,.id-facts b,.statline b{font-size:22px}
   .shot figcaption,.shot figcaption b,.shot figcaption span,.shot figcaption p,.mv-vid figcaption,.mv-vid figcaption span,.hero-visual-cap,.id-motifs figcaption,.id-motifs figcaption b,.eut-g4 figcaption,.eut-g4 figcaption b,.type-facts span,.id-facts span,.statline span,.type-year,.type-collab,.fineline,.mv-note,.decide-sub,#case-03 .decide-sub,.sec-meta{font-size:12px}
   .vg-meta{margin-left:0}
+  .popup-grid--3{grid-template-columns:1fr}
 }
 @media (max-width:600px){
-  .popup-grid{grid-template-columns:1fr}
+  .popup-grid,.popup-grid--3{grid-template-columns:1fr}
 }
 </style>
 <noscript><style>.rv{opacity:1!important;transform:none!important}</style></noscript>
@@ -1233,7 +1235,7 @@ em{font-style:normal}
         <h3 class="vg-title">부산 OK 읏맨 팝업스토어</h3>
         <p class="vg-meta">부산 롯데백화점 · 2025.10.17–30 · 일부 실행 외주 협업</p>
       </header>
-      <div class="popup-grid">
+      <div class="popup-grid popup-grid--3">
         <figure class="shot">
           <button class="shot-btn" type="button" aria-label="부산 OK 읏맨 팝업스토어 전경 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 전경 · 2025.10.17–30 · 일부 실행 외주 협업">
             <span class="shot-frame" style="--ar:1600/1067"><img src="assets/img/c04-popup-busan-1.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="부산 롯데백화점 OK 읏맨 팝업스토어 전경 — 코트 그래픽과 유니폼·인형 진열"><span class="zoom-badge" aria-hidden="true"></span></span>
@@ -1245,12 +1247,6 @@ em{font-style:normal}
             <span class="shot-frame" style="--ar:1600/1067"><img src="assets/img/c04-popup-busan-2.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="부산 팝업 키재기 월과 선수단 캐릭터 벽화 — BUSAN OKMAN VOLLEYBALL CLUB"><span class="zoom-badge" aria-hidden="true"></span></span>
           </button>
           <figcaption><b>키재기 월 · 캐릭터 벽화</b><span>선수 키재기 월과 응원 벽화</span></figcaption>
-        </figure>
-        <figure class="shot">
-          <button class="shot-btn" type="button" aria-label="부산 팝업 스태프 응대 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 방문객과 스태프 · 굿즈 진열 · 2025.10.17–30 · 일부 실행 외주 협업">
-            <span class="shot-frame" style="--ar:1600/1067"><img src="assets/img/c04-popup-busan-3.webp" width="1600" height="1067" loading="lazy" decoding="async" alt="BUSAN 후디를 입은 스태프가 방문객에게 굿즈를 설명하는 모습"><span class="zoom-badge" aria-hidden="true"></span></span>
-          </button>
-          <figcaption><b>스태프 응대 · 굿즈</b><span>방문객과 스태프</span></figcaption>
         </figure>
         <figure class="shot">
           <button class="shot-btn" type="button" aria-label="부산 팝업 방문객 키링 구경 확대 보기" data-cap="부산 OK 읏맨 팝업스토어 — 방문객 키링 구경 · 2025.10.17–30 · 일부 실행 외주 협업">
