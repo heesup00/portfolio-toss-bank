@@ -543,6 +543,11 @@ em{font-style:normal}
 .id-figs .picto24{grid-column:span 6}
 .id-figs .shot-frame{background:#fff;border:1px solid var(--line)}
 .id-figs figcaption{margin-top:9px}
+/* 픽토그램 통일 규칙 — 제작 과정 5컷 컴팩트 스트립 */
+.id-motifs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-top:10px;max-width:1320px}
+.id-motifs .shot-frame{background:#fff;border:1px solid var(--line)}
+.id-motifs figcaption{margin-top:4px;display:block;font-size:11.5px;line-height:1.3}
+.id-motifs figcaption b{font-weight:700;color:var(--ink)}
 
 /* 03 모션 — 71초 스크린세이버 전체본 기본 노출: figure 1개 · 커스텀 재생 바(영상 바깥 하단) */
 #case-03{padding-top:clamp(44px,4.4vw,68px);padding-bottom:clamp(40px,3.8vw,60px)}
@@ -668,6 +673,8 @@ em{font-style:normal}
   .mv-time{min-width:74px;font-size:11.5px}
   .hero-visual-cap{font-size:12px}
   .oneline{padding:20px 0}
+  .id-motifs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding-bottom:4px;margin-right:calc(var(--pad)*-1);padding-right:var(--pad)}
+  .id-motifs figure{flex:0 0 44%;scroll-snap-align:start}
   .tester-stage{font-size:clamp(22px,7.2vw,34px)}
   .lb-stage{padding:0 8px}
   .lb-prev{left:4px}.lb-next{right:4px}
@@ -943,7 +950,7 @@ em{font-style:normal}
     <div class="grid12 id-figs rv">
       <figure class="col6 ci-guide shot">
         <button class="shot-btn" type="button" aria-label="OK금융그룹 CI 리뉴얼 및 가이드·서식류 매뉴얼 확대 보기" data-cap="CI 리뉴얼 및 가이드 · 서식류 매뉴얼 — 2015.06 ~ · 구축 총괄">
-          <span class="shot-frame" style="--ar:670/368"><img src="assets/img/c01-ci-guide.webp" width="670" height="368" loading="lazy" decoding="async" alt="OK금융그룹 CI 리뉴얼 및 가이드·서식류 매뉴얼"><span class="zoom-badge" aria-hidden="true"></span></span>
+          <span class="shot-frame" style="--ar:1600/879"><img src="assets/img/c01-ci-guide.webp" width="1600" height="879" loading="lazy" decoding="async" alt="OK금융그룹 CI 리뉴얼 및 가이드·서식류 매뉴얼"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
         <figcaption><b>CI 리뉴얼 및 가이드 · 서식류 매뉴얼</b><span>2015.06 ~ · 구축 총괄</span></figcaption>
       </figure>
@@ -952,6 +959,39 @@ em{font-style:normal}
           <span class="shot-frame shot-frame--contain" style="--ar:1574/815"><img src="assets/img/c04-picto-24.webp" width="1574" height="815" loading="lazy" decoding="async" alt="OK금융그룹 픽토그램 200종 중 대표 32종 — 회색 원형 아이콘 8×4 그리드"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
         <figcaption><b>픽토그램 200종 중 대표 32종 발췌</b><span>두께조절 아이콘 · 1차 2016.06–10 · 2차 2017.03–05 · 전 계열사 시각 언어 기준</span></figcaption>
+      </figure>
+    </div>
+
+    <div class="id-motifs rv" aria-label="픽토그램 통일 규칙 — 제작 과정 5컷">
+      <figure class="shot">
+        <button class="shot-btn" type="button" aria-label="픽토그램 통일 규칙 — 모티프·달걀 확대 보기" data-cap="픽토그램 통일 규칙 — 모티프·달걀 · 제작 과정 1/5">
+          <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c02-motif-egg.webp" width="640" height="480" loading="lazy" decoding="async" alt="픽토그램 통일 규칙 — 달걀 모티프"><span class="zoom-badge" aria-hidden="true"></span></span>
+        </button>
+        <figcaption><b>모티프·달걀</b></figcaption>
+      </figure>
+      <figure class="shot">
+        <button class="shot-btn" type="button" aria-label="픽토그램 통일 규칙 — 커브 라인 확대 보기" data-cap="픽토그램 통일 규칙 — 커브 라인 · 제작 과정 2/5">
+          <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c02-motif-curve.webp" width="640" height="480" loading="lazy" decoding="async" alt="픽토그램 통일 규칙 — 커브 라인"><span class="zoom-badge" aria-hidden="true"></span></span>
+        </button>
+        <figcaption><b>커브 라인</b></figcaption>
+      </figure>
+      <figure class="shot">
+        <button class="shot-btn" type="button" aria-label="픽토그램 통일 규칙 — 워드마크 적용 확대 보기" data-cap="픽토그램 통일 규칙 — 워드마크 적용 · 제작 과정 3/5">
+          <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c02-motif-wordmark.webp" width="640" height="480" loading="lazy" decoding="async" alt="픽토그램 통일 규칙 — 워드마크 적용"><span class="zoom-badge" aria-hidden="true"></span></span>
+        </button>
+        <figcaption><b>워드마크 적용</b></figcaption>
+      </figure>
+      <figure class="shot">
+        <button class="shot-btn" type="button" aria-label="픽토그램 통일 규칙 — 둥근 형태 A·B·C 확대 보기" data-cap="픽토그램 통일 규칙 — 둥근 형태 A·B·C · 제작 과정 4/5">
+          <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c02-motif-round.webp" width="640" height="480" loading="lazy" decoding="async" alt="픽토그램 통일 규칙 — 둥근 형태 A·B·C"><span class="zoom-badge" aria-hidden="true"></span></span>
+        </button>
+        <figcaption><b>둥근 형태 A·B·C</b></figcaption>
+      </figure>
+      <figure class="shot">
+        <button class="shot-btn" type="button" aria-label="픽토그램 통일 규칙 — 사람 형태 확대 보기" data-cap="픽토그램 통일 규칙 — 사람 형태 · 제작 과정 5/5">
+          <span class="shot-frame" style="--ar:4/3"><img src="assets/img/c02-motif-people.webp" width="640" height="480" loading="lazy" decoding="async" alt="픽토그램 통일 규칙 — 사람 형태"><span class="zoom-badge" aria-hidden="true"></span></span>
+        </button>
+        <figcaption><b>사람 형태</b></figcaption>
       </figure>
     </div>
   </div>
@@ -1053,7 +1093,7 @@ em{font-style:normal}
     <!-- 경기장 풀폭 -->
     <figure class="shot volley-hero">
       <button class="shot-btn" type="button" aria-label="부산 홈 경기장 풀폭 확대 보기" data-cap="부산 홈 경기장 — 선수단과 관중 · 경기장 내외부 디자인 총괄 · 2025.07 ~">
-        <span class="shot-frame" style="--ar:1000/531"><img src="assets/img/hero-volley-cut.webp" width="1000" height="531" loading="lazy" decoding="async" alt="부산 홈 경기장 — 선수단과 관중이 함께한 홈 경기장 전경"><span class="zoom-badge" aria-hidden="true"></span></span>
+        <span class="shot-frame" style="--ar:2688/1428"><img src="assets/img/hero-volley-cut.webp" width="2688" height="1428" loading="lazy" decoding="async" alt="부산 홈 경기장 — 폭죽 연기와 관중 응원을 배경으로 선수 3인이 선 전경"><span class="zoom-badge" aria-hidden="true"></span></span>
       </button>
       <figcaption><b>부산 홈 경기장</b><span>선수단과 관중 · 경기장 내외부 디자인 총괄 · 2025.07 ~</span></figcaption>
     </figure>
@@ -1062,13 +1102,13 @@ em{font-style:normal}
       <div class="b-left">
       <figure class="shot">
         <button class="shot-btn" type="button" aria-label="부산 홈 경기장 전경 확대 보기" data-cap="부산 홈 경기장 — 경기장 내외부 디자인 총괄 · 2025.07 ~">
-          <span class="shot-frame" style="--ar:718/380"><img src="assets/img/c04-volley-a.webp" width="718" height="380" loading="lazy" decoding="async" alt="부산 홈 경기장 전경 — 관중석과 응원 스트리머"><span class="zoom-badge" aria-hidden="true"></span></span>
+          <span class="shot-frame" style="--ar:1600/847"><img src="assets/img/c04-volley-a.webp" width="1600" height="847" loading="lazy" decoding="async" alt="부산 홈 경기장 내부 전경 — 정면에서 본 코트와 관중석"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
         <figcaption><b>부산 홈 경기장 — 경기장 내외부</b><span>관중과 응원 · 경기장 내외부 디자인 총괄 · 2025.07 ~</span></figcaption>
       </figure>
       <figure class="shot">
         <button class="shot-btn" type="button" aria-label="경기장 외관과 대형 배너 확대 보기" data-cap="경기장 외관 · 대형 배너 — 직접 디자인">
-          <span class="shot-frame" style="--ar:486/293"><img src="assets/img/c04-volley-c.webp" width="486" height="293" loading="lazy" decoding="async" alt="경기장 외관과 대형 배너"><span class="zoom-badge" aria-hidden="true"></span></span>
+          <span class="shot-frame" style="--ar:1600/965"><img src="assets/img/c04-volley-c.webp" width="1600" height="965" loading="lazy" decoding="async" alt="경기장 외관 — 읏맨 로고와 선수 대형 배너, 입장 관중 줄"><span class="zoom-badge" aria-hidden="true"></span></span>
         </button>
         <figcaption><b>경기장 외관 · 대형 배너</b><span>직접 디자인</span></figcaption>
       </figure>
